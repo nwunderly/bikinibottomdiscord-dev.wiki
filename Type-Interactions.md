@@ -10,7 +10,7 @@ TYPES:
 - dragon
 
 NOTES:
-- spooky immune to sound attacks
+- 
 - 
 -
 
