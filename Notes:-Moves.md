@@ -1,0 +1,1 @@
+<sup>Info for each move, with anything you find out about its type, what mons can learn it, how much damage it does, accuracy, additional effects, etc.</sup>
