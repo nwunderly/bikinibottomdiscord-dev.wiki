@@ -1,4 +1,3 @@
-<sup>Make a new card for each mon</sup>
 <sup>Put any info you find about particular jellymons that might be useful to add to the site</sup>
 
 ### TEMPLATE:
