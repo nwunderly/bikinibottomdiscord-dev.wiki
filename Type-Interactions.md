@@ -16,6 +16,7 @@ NOTES:
 
 TYPE CHART:
 
+|                                      o                                            |
 |         |Sting  |Shock  |Fighting |Mutant |Bubble |Spooky |Sound  |Frost  |Dragon |
 |---------|-------|-------|---------|-------|-------|-------|-------|-------|-------|
 |Sting    |       |       |         |       |       |       |       |       |       |
