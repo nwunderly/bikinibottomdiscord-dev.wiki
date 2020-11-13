@@ -24,6 +24,6 @@ TYPE CHART:
 |⚔️Mutant  |       |       |          |        |        |        |       |       |        |
 |⚔️Bubble  |       |       |          |        |        |        |       |       |        |
 |⚔️Spooky  |       |       |          |        |        |        |       |       |        |
-|⚔️Sound   |       |       |          |        |        |        |       |       |        |
+|⚔️Sound   |       |       |          |        |        |   0%   |       |       |        |
 |⚔️Frost   |       |       |          |        |        |        |       |       |        |
 |⚔️Dragon  |       |       |          |        |        |        |       |       |        |
