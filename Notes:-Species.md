@@ -31,13 +31,13 @@ Boxba:
   evo_mon: ?
   moves:
 
-Sparky:
+Sparks:
   types:
   evo_lvl: ?
   evo_mon: ?
   moves:
 
-Sparky:
+Met:
   types:
   evo_lvl: ?
   evo_mon: ?
