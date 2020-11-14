@@ -11,18 +11,54 @@ moves:
 stats:
 - {STAT} {RANK}
 ```
-===============================================================
 
-| Jellymon | Type     | Evo-lvl | Evo-mon
-|----------|----------|---------|--------
-| Bulba    | Fighting | 20      | Boxba
-evo: lvl20 (         )
+***
 
-moves:
-- lvl{LEVEL} {MOVE}
+```yml
+#####################################################
 
-stats:
-- {STAT} {RATING}
+Bulba:
+  types: fighting
+  evo_lvl: 20
+  evo_mon: Boxba
+  moves:
+    0: defense curl,pound
+    6: baby flame
+
+Boxba:
+  types: fighting
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+
+Sparky:
+  types:
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+
+Sparky:
+  types:
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+
+Dagare:
+  types: sting
+  evo_lvl: 20
+  evo_mon: Terrord
+  moves:
+    0: scratch,leer
+    9: quick attack
+    14: sharpen
+    17: stun
+    19: pressure points
+
+Terrord:
+  types: sting,spooky
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
 
 
 
