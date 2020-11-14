@@ -11,17 +11,18 @@ TYPES:
 - flying
 
 NOTES:
-- sting type -> crook = 2x
 - confusion -> sound type = 2x
--
+- shock -> spooky,flying = 0x
+- bubble -> sting,frost = 2x
+- dragon -> misty (frost,sound)? = 2x
 
 TYPE CHART:
 
 |          |🛡️Sting|🛡️Shock|🛡️Fighting|🛡️Mutant|🛡️Bubble|🛡️Spooky|🛡️Sound|🛡️Frost|🛡️Dragon|🛡️Flying|
 |----------|-------|-------|----------|--------|--------|--------|-------|-------|--------|--------|
-|⚔️Sting   |       |       |          |        |        |        |    1  |       |        |        |
+|⚔️Sting   |       |       |          |        |        |    2   |    1  |       |        |        |
 |⚔️Shock   |       |       |          |        |        |        |  0.5  |       |        |        |
-|⚔️Fighting|   1   |       |          |        |        |        |    1  |       |        |        |
+|⚔️Fighting|   1   |       |     1    |        |        |        |    1  |       |        |        |
 |⚔️Mutant  |       |       |          |        |        |        |       |       |        |        |
 |⚔️Bubble  |       |       |          |        |        |        |    1  |       |        |        |
 |⚔️Spooky  |       |       |          |        |        |        |    2  |       |        |        |
