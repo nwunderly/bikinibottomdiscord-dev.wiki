@@ -2,7 +2,7 @@
 
 Officially announced on October 9th, 2020, 'Shell Coins', or more commonly called, 'Shells', are the in-server currency for the Bikini Bottom discord server. Every message you send in any text channel (not including #starboard, #rock-bottom, #mod-thots, #mod-help, and #bikini-bottom-town-hall) gets you a chance of getting 0.1 to 1.9 Shells. With Shells, you can view how many you have with the `Bank of Bikini Bottom #9854`bot. You can also buy items with the `Barg'n-Mart #9623` bot. (See command info to learn how) The announcement message can be found [here.](https://discord.com/channels/384811165949231104/476854142846107668/764330255838085161)
 ***
-# Command Info
+# Commands Info
 
 All of the following commands are used for both `Bank of Bikini Bottom #9854` and `Barg'n-Mart #9623` bots. You must have access to all of the channels before you can use these bots.
 
