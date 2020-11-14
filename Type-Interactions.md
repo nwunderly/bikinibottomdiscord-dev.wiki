@@ -11,10 +11,9 @@ TYPES:
 - flying
 
 NOTES:
-- confusion -> sound type = 2x
 - shock -> spooky,flying = 0x
 - bubble -> sting,frost = 2x
-- dragon -> misty (frost,sound)? = 2x
+- dragon -> misty (frost? sound?) = 2x
 
 TYPE CHART:
 
