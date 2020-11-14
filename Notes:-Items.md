@@ -1,6 +1,6 @@
-# Royal Items
+# **Royal Items**
 
-_Royal items only affect server roles, rank experience, and shells (the server currency)_
+_Royal items **only** affect server roles, rank experience, and shells (the server currency)_
 ***
 **Name:** Rubber Gloves 
 
@@ -91,7 +91,7 @@ _Royal items only affect server roles, rank experience, and shells (the server c
 
 **Description:** Buy your way into #mod-thots and send a single message
 
-# Jellymon Items
+# **Jellymon Items**
 
 _All Jellymon items are apart of `Jellymon #9372` bot_
 ***
