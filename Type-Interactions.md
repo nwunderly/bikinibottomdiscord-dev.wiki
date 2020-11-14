@@ -8,6 +8,7 @@ TYPES:
 - sound
 - frost
 - dragon
+- flying
 
 NOTES:
 - sting type -> crook = 2x
@@ -18,14 +19,15 @@ NOTES:
 
 TYPE CHART:
 
-|          |🛡️Sting|🛡️Shock|🛡️Fighting|🛡️Mutant|🛡️Bubble|🛡️Spooky|🛡️Sound|🛡️Frost|🛡️Dragon|
-|----------|-------|-------|----------|--------|--------|--------|-------|-------|--------|
-|⚔️Sting   |       |       |          |        |        |        |       |       |        |
-|⚔️Shock   |       |       |          |        |        |        |       |       |        |
-|⚔️Fighting|   1   |       |          |        |        |        |       |       |        |
-|⚔️Mutant  |       |       |          |        |        |        |       |       |        |
-|⚔️Bubble  |       |       |          |        |        |        |    1  |       |        |
-|⚔️Spooky  |       |       |          |        |        |        |    2  |       |        |
-|⚔️Sound   |       |       |          |        |        |    0   |       |       |        |
-|⚔️Frost   |       |       |          |        |        |        |       |       |        |
-|⚔️Dragon  |       |       |          |        |        |        |       |       |        |
+|          |🛡️Sting|🛡️Shock|🛡️Fighting|🛡️Mutant|🛡️Bubble|🛡️Spooky|🛡️Sound|🛡️Frost|🛡️Dragon|🛡️Flying|
+|----------|-------|-------|----------|--------|--------|--------|-------|-------|--------|--------|
+|⚔️Sting   |       |       |          |        |        |        |    1  |       |        |        |
+|⚔️Shock   |       |       |          |        |        |        |       |       |        |        |
+|⚔️Fighting|   1   |       |          |        |        |        |    1  |       |        |        |
+|⚔️Mutant  |       |       |          |        |        |        |       |       |        |        |
+|⚔️Bubble  |       |       |          |        |        |        |    1  |       |        |        |
+|⚔️Spooky  |       |       |          |        |        |        |    2  |       |        |        |
+|⚔️Sound   |       |       |          |        |        |    0   |       |       |        |        |
+|⚔️Frost   |       |       |          |        |        |        |       |       |        |        |
+|⚔️Dragon  |       |       |          |        |        |        |       |       |        |        |
+|⚔️Flying  |       |       |          |        |        |    1   |       |       |        |        |
