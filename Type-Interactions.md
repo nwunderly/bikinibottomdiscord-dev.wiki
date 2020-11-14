@@ -13,8 +13,6 @@ TYPES:
 NOTES:
 - sting type -> crook = 2x
 - confusion -> sound type = 2x
-- frost type -> albin = 2x
-- sound type -> albin,pinky = 2x
 -
 
 TYPE CHART:
@@ -27,7 +25,7 @@ TYPE CHART:
 |⚔️Mutant  |       |       |          |        |        |        |       |       |        |        |
 |⚔️Bubble  |       |       |          |        |        |        |    1  |       |        |        |
 |⚔️Spooky  |       |       |          |        |        |        |    2  |       |        |        |
-|⚔️Sound   |       |       |          |        |        |    0   |       |       |        |        |
-|⚔️Frost   |       |       |          |        |        |        |       |       |        |        |
+|⚔️Sound   |       |       |          |        |    2   |    0   |       |       |        |        |
+|⚔️Frost   |       |       |          |        |    2   |        |       |       |        |        |
 |⚔️Dragon  |       |       |          |        |        |        |       |       |        |        |
-|⚔️Flying  |       |       |          |        |        |    1   |       |       |        |        |
+|⚔️Flying  |       |       |          |        |    2   |    1   |       |       |        |        |
