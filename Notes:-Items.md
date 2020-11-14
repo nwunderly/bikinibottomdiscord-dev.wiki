@@ -1,15 +1,48 @@
 # General Information
 
-Officially announced on October 9th, 2020, 'Shell Coins', or more commonly called, 'Shells', are the in-server currency for the Bikini Bottom discord server. Every message you send in any of the text channels (not including #starboard, #rock-bottom, #mod-thots, #mod-help, and #bikini-bottom-town-hall) gets you a chance of getting 0.1 to 1.9 shells. With Shells, you can view how many you have with the `Bank of Bikini Bottom #9854`bot. You can also buy items with the `Barg'n-Mart #9623` bot. (See command info to learn how) The announcement message can be found [here.](https://discord.com/channels/384811165949231104/476854142846107668/764330255838085161)
+Officially announced on October 9th, 2020, 'Shell Coins', or more commonly called, 'Shells', are the in-server currency for the Bikini Bottom discord server. Every message you send in any text channel (not including #starboard, #rock-bottom, #mod-thots, #mod-help, and #bikini-bottom-town-hall) gets you a chance of getting 0.1 to 1.9 Shells. With Shells, you can view how many you have with the `Bank of Bikini Bottom #9854`bot. You can also buy items with the `Barg'n-Mart #9623` bot. (See command info to learn how) The announcement message can be found [here.](https://discord.com/channels/384811165949231104/476854142846107668/764330255838085161)
 ***
 # Command Info
 
 All of the following commands are used for both `Bank of Bikini Bottom #9854` and `Barg'n-Mart #9623` bots. You must have access to all of the channels before you can use these bots.
 
+### Bank of Bikini Bottom #9854 commands:
+
+**!bankhelp** - Shows the help page for the `Bank of Bikini Bottom #9854` bot
+
+**!bankstat** - Shows the overall statistics for the `Bank of Bikini Bottom #9854` bot
+
+**!openaccount**/ **!oa** - Open a checking account with The Bank of Bikini Bottom™! Allows you to save your Shell Coins and do investments!
+
+**!closeaccount** - Closes your checking account with The Bank of Bikini Bottom™ and pulverizes your Shell Coins. ***This will delete all your currency data!***
+
+**!wallet** / **!w** - View your balance, your investment amounts, and your account status!
+
+**!transfer [amount] [member]** - Transfer a givin amount to another bank member. _Incurs a 5% convenience fee_
+
+**!lottery** / **!lotto** - Show the current Bikini Bottom Lottery pool
+
+**!enterlottery** / **!enterlotto** / **!el** - Pay 5 Shell Coins to enter the Bikini Lottery pool. Winners are drawn at midnight EST.
+
+
+### Barg'n-Mart #9623 commands:
+**!marthelp** - Shows the help page for the `Barg'n-Mart #9623` bot
+
+**!martstat** - Shows the overall statistics for the `Barg'n-Mart #9623` bot
+
+**!mart** / **!store** - Shows the available items for sale in the store.
+
+**!mart (item name or page number)** / **!store (item name or page number)** - Quickly shows an item in the store.
+
+**!buy [item number] (amount)** / **!purchase [item number] (amount)** - Quickly buys an item in the store.
+***
+
+
 # **Royal Items**
 
 Royal items **only** affect server roles, rank experience, and shells (the server currency)
 ***
+
 **Name:** Rubber Gloves 
 
 **Item Number:** NH00
