@@ -1,3 +1,5 @@
 <sup>Stuff that doesn't belong in any of the other pages, put here, including general strategy tips/tricks, notes for other people on what you're looking into (and what you think would be worth trying to find to add here) etc</sup>
 
 `If anyone could, please double check all the items in "Notes: Items". Also see if I made any grammatical errors. Thanks! - No ob`
+
+`In the Jellymon Items menu, I think it would be better if the information & commands info is at the top of the page (The first 2 section in Notes: Items), then all of the items would be listed by their Item number, then sectioned off by their category. (Like how it is now) Anyways, I might list all of the jellyfish from the jellydex, but I'm super tried rn, so goodnight peeps.`
