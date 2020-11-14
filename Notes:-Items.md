@@ -1173,21 +1173,3 @@
 **Category:** Boost
 
 **Description:** Anchor! Anchor! I can't find my giant rusty anchor!!!!! Oh here it is... reduces your swimming speed.
-***
-**Name:** Giant Rusty Anchor
-
-**Item Number:** JM80
-
-**Cost:** 10 Shells
-
-**Stack Count:** 25
-
-**Consumable:** Yes
-
-**Battle Exclusive:** No
-
-**Held by Jellymon:** No
-
-**Category:** Boost
-
-**Description:** Anchor! Anchor! I can't find my giant rusty anchor!!!!! Oh here it is... reduces your swimming speed.
