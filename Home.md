@@ -1,5 +1,7 @@
 # Welcome to the bikinibottomdiscord-dev wiki!
 
+### Table of Contests
+
 [General Notes](https://github.com/nwunderly/bikinibottomdiscord-dev/wiki/General-Notes)
 
 [Item Notes](https://github.com/nwunderly/bikinibottomdiscord-dev/wiki/Notes:-Items)
