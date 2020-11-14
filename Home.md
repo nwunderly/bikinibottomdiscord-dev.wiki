@@ -4,10 +4,10 @@
 
 [General Notes](https://github.com/nwunderly/bikinibottomdiscord-dev/wiki/General-Notes)
 
-[Item Notes](https://github.com/nwunderly/bikinibottomdiscord-dev/wiki/Notes:-Items)
+[Notes: Items](https://github.com/nwunderly/bikinibottomdiscord-dev/wiki/Notes:-Items)
 
-[Move Notes](https://github.com/nwunderly/bikinibottomdiscord-dev/wiki/Notes:-Moves)
+[Notes: Moves](https://github.com/nwunderly/bikinibottomdiscord-dev/wiki/Notes:-Moves)
 
-[Species Notes](https://github.com/nwunderly/bikinibottomdiscord-dev/wiki/Notes:-Species)
+[Notes: Species](https://github.com/nwunderly/bikinibottomdiscord-dev/wiki/Notes:-Species)
 
-[Type Interactions Notes](https://github.com/nwunderly/bikinibottomdiscord-dev/wiki/Type-Interactions)
+[Type Interactions](https://github.com/nwunderly/bikinibottomdiscord-dev/wiki/Type-Interactions)
