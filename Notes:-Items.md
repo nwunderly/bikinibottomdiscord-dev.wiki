@@ -1,6 +1,14 @@
+# General Information
+
+Officially announced on October 9th, 2020, 'Shell Coins', or more commonly called, 'Shells', are the in-server currency for the Bikini Bottom discord server. Every message you send in any of the text channels (not including #starboard, #rock-bottom, #mod-thots, #mod-help, and #bikini-bottom-town-hall) gets you a chance of getting 0.1 to 1.9 shells. With Shells, you can view how many you have with the `Bank of Bikini Bottom #9854`bot. You can also buy items with the `Barg'n-Mart #9623` bot. (See command info to learn how) The announcement message can be found [here.](https://discord.com/channels/384811165949231104/476854142846107668/764330255838085161)
+***
+# Command Info
+
+All of the following commands are used for both `Bank of Bikini Bottom #9854` and `Barg'n-Mart #9623` bots. You must have access to all of the channels before you can use these bots.
+
 # **Royal Items**
 
-_Royal items **only** affect server roles, rank experience, and shells (the server currency)_
+Royal items **only** affect server roles, rank experience, and shells (the server currency)
 ***
 **Name:** Rubber Gloves 
 
@@ -93,7 +101,7 @@ _Royal items **only** affect server roles, rank experience, and shells (the serv
 
 # **Jellymon Items**
 
-_All Jellymon items are apart of `Jellymon #9372` bot_
+All Jellymon items are apart of `Jellymon #9372` bot
 ***
 
 
