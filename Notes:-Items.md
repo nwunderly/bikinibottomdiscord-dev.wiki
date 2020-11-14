@@ -1,4 +1,7 @@
 # Royal Items
+
+_Royal items only affect server roles, rank experience, and shells (the server currency)_
+***
 **Name:** Rubber Gloves 
 
 **Item Number:** NH00
@@ -89,6 +92,10 @@
 **Description:** Buy your way into #mod-thots and send a single message
 
 # Jellymon Items
+
+_All Jellymon items are apart of `Jellymon #9372` bot_
+***
+
 
 **Name:** Glass Jar
 
