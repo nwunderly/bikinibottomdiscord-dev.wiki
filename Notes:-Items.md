@@ -650,3 +650,544 @@
 **Category:** Healing
 
 **Description:** Cures all active status conditions
+***
+**Name:** Coral Bits
+
+**Item Number:** JM42
+
+**Cost:** 10 Shells
+
+**Stack Count:** 1
+
+**Consumable:** Yes
+
+**Battle Exclusive:** Yes
+
+**Held by Jellymon:** No
+
+**Category:** Healing
+
+**Description:** Heals 50 HP
+***
+**Name:** Seaweed Salad
+
+**Item Number:** JM43
+
+**Cost:** 15 Shells
+
+**Stack Count:** 1
+
+**Consumable:** Yes
+
+**Battle Exclusive:** Yes
+
+**Held by Jellymon:** No
+
+**Category:** Healing
+
+**Description:** Heals 150 HP
+***
+**Name:** Kelp Shake
+
+**Item Number:** JM44
+
+**Cost:** 15 Shells
+
+**Stack Count:** 1
+
+**Consumable:** Yes
+
+**Battle Exclusive:** Yes
+
+**Held by Jellymon:** No
+
+**Category:** Healing
+
+**Description:** Heals all HP
+***
+**Name:** Krusty Combo
+
+**Item Number:** JM44
+
+**Cost:** 25 Shells
+
+**Stack Count:** 1
+
+**Consumable:** Yes
+
+**Battle Exclusive:** Yes
+
+**Held by Jellymon:** No
+
+**Category:** Healing
+
+**Description:** Heals all HP and status conditions
+***
+**Name:** Salor's Surprise
+
+**Item Number:** JM49
+
+**Cost:** 30 Shells
+
+**Stack Count:** 1
+
+**Consumable:** Yes
+
+**Battle Exclusive:** Yes
+
+**Held by Jellymon:** No
+
+**Category:** Healing
+
+**Description:** Revives a random fainted Jellymon in your party to full HP
+***
+**Name:** Soul's Catalyst
+
+**Item Number:** JM50
+
+**Cost:** 10 Shells
+
+**Stack Count:** 25
+
+**Consumable:** Yes
+
+**Battle Exclusive:** No
+
+**Held by Jellymon:** No
+
+**Category:** Boost
+
+**Description:** Krabs will sell your soul for only 62 cents. This potion will increase your HP making you now worth 70 cents to him!
+***
+**Name:** Tentacle Extensions
+
+**Item Number:** JM51
+
+**Cost:** 10 Shells
+
+**Stack Count:** 25
+
+**Consumable:** Yes
+
+**Battle Exclusive:** No
+
+**Held by Jellymon:** No
+
+**Category:** Boost
+
+**Description:** Go to your Jellymon's favorite salon and get them some artificial tentacle entensions because they deserve better. Increases your stinger count.
+***
+**Name:** Botox Injection
+
+**Item Number:** JM52
+
+**Cost:** 10 Shells
+
+**Stack Count:** 25
+
+**Consumable:** Yes
+
+**Battle Exclusive:** No
+
+**Held by Jellymon:** No
+
+**Category:** Boost
+
+**Description:** Artificially swells your Jellymon's skin thickness.
+***
+**Name:** Venom Gland
+
+**Item Number:** JM53
+
+**Cost:** 10 Shells
+
+**Stack Count:** 25
+
+**Consumable:** Yes
+
+**Battle Exclusive:** No
+
+**Held by Jellymon:** No
+
+**Category:** Boost
+
+**Description:** Sandy brought home some rattlesnake glands from Texas. Drench your stingers in these secretions!
+***
+**Name:** Dive Flipper
+
+**Item Number:** JM54
+
+**Cost:** 10 Shells
+
+**Stack Count:** 25
+
+**Consumable:** Yes
+
+**Battle Exclusive:** No
+
+**Held by Jellymon:** No
+
+**Category:** Boost
+
+**Description:** Attaches large dive flippers to your Jellymon's tenticles for a faster swim speed!
+***
+**Name:** Dark License
+
+**Item Number:** JM56
+
+**Cost:** 1,000 Shells
+
+**Stack Count:** 2
+
+**Consumable:** No
+
+**Battle Exclusive:** No
+
+**Held by Jellymon:** No
+
+**Category:** License-Cosmetic
+
+**Description:** Dark theme standard issue Catcher's License card.
+***
+**Name:** Krusty Krab Team Background
+
+**Item Number:** JM60
+
+**Cost:** 1,000 Shells
+
+**Stack Count:** 2
+
+**Consumable:** No
+
+**Battle Exclusive:** No
+
+**Held by Jellymon:** No
+
+**Category:** Team-Cosmetic
+
+**Description:** Krusty Krab team background.
+***
+**Name:** Sunset Enviroment
+
+**Item Number:** JM64
+
+**Cost:** 1,000 Shells
+
+**Stack Count:** 2
+
+**Consumable:** No
+
+**Battle Exclusive:** No
+
+**Held by Jellymon:** No
+
+**Category:** Battle-Cosmetic
+
+**Description:** Calming sunset Jellymon battle background location.
+***
+**Name:** Treedome Enviroment
+
+**Item Number:** JM65
+
+**Cost:** 1,000 Shells
+
+**Stack Count:** 2
+
+**Consumable:** No
+
+**Battle Exclusive:** No
+
+**Held by Jellymon:** No
+
+**Category:** Battle-Cosmetic
+
+**Description:** Sand's Treedome Jellymon battle background location.
+***
+**Name:** Warm Blanket
+
+**Item Number:** JM66
+
+**Cost:** 1 Shells
+
+**Stack Count:** 600
+
+**Consumable:** Yes
+
+**Battle Exclusive:** No
+
+**Held by Jellymon:** No
+
+**Category:** Recovery
+
+**Description:** Provides 5 HP gains applied to Jellymons on your team in order until exhausted or fully healed. Fully healed Jellymons have their move uses replenished fully.
+***
+**Name:** Heated Blanket
+
+**Item Number:** JM67
+
+**Cost:** 2 Shells
+
+**Stack Count:** 300
+
+**Consumable:** Yes
+
+**Battle Exclusive:** No
+
+**Held by Jellymon:** No
+
+**Category:** Recovery
+
+**Description:** Provides 10 HP gains applied to Jellymons on your team in order until exhausted or fully healed. Fully healed Jellymons have their move uses replenished fully.
+***
+**Name:** Seanutbutter Sandwhich
+
+**Item Number:** JM68
+
+**Cost:** 5 Shells
+
+**Stack Count:** 120
+
+**Consumable:** Yes
+
+**Battle Exclusive:** No
+
+**Held by Jellymon:** No
+
+**Category:** Recovery
+
+**Description:** Provides 25 HP gains applied to Jellymons on your team in order until exhausted or fully healed. Fully healed Jellymons have their move uses replenished fully.
+***
+**Name:** Home Remedy
+
+**Item Number:** JM69
+
+**Cost:** 10 Shells
+
+**Stack Count:** 60
+
+**Consumable:** Yes
+
+**Battle Exclusive:** No
+
+**Held by Jellymon:** No
+
+**Category:** Recovery
+
+**Description:** Provides 50 HP gains applied to Jellymons on your team in order until exhausted or fully healed. Fully healed Jellymons have their move uses replenished fully.
+***
+**Name:** Seanutbutter and Jam Sandwich
+
+**Item Number:** JM70
+
+**Cost:** 15 Shells
+
+**Stack Count:** 30
+
+**Consumable:** Yes
+
+**Battle Exclusive:** No
+
+**Held by Jellymon:** No
+
+**Category:** Recovery
+
+**Description:** Provides 100 HP gains applied to Jellymons on your team in order until exhausted or fully healed. Fully healed Jellymons have their move uses replenished fully.
+***
+**Name:** Grandma's Cookies
+
+**Item Number:** JM71
+
+**Cost:** 25 Shells
+
+**Stack Count:** 12
+
+**Consumable:** Yes
+
+**Battle Exclusive:** No
+
+**Held by Jellymon:** No
+
+**Category:** Recovery
+
+**Description:** Provides 250 HP gains applied to Jellymons on your team in order until exhausted or fully healed. Fully healed Jellymons have their move uses replenished fully.
+***
+**Name:** Pushups
+
+**Item Number:** JM72
+
+**Cost:** 1 Shells
+
+**Stack Count:** 100
+
+**Consumable:** Yes
+
+**Battle Exclusive:** No
+
+**Held by Jellymon:** No
+
+**Category:** Exercise
+
+**Description:** Provides 50 move use points applied to Jellymons and moves on your team in order until exhausted or fully replenished.
+***
+
+**Name:** Chin Ups
+
+**Item Number:** JM73
+
+**Cost:** 2 Shells
+
+**Stack Count:** 50
+
+**Consumable:** Yes
+
+**Battle Exclusive:** No
+
+**Held by Jellymon:** No
+
+**Category:** Exercise
+
+**Description:** Provides 100 move use points applied to Jellymons and moves on your team in order until exhausted or fully replenished.
+***
+**Name:** Ab Blaster Max
+
+**Item Number:** JM74
+
+**Cost:** 5 Shells
+
+**Stack Count:** 20
+
+**Consumable:** Yes
+
+**Battle Exclusive:** No
+
+**Held by Jellymon:** No
+
+**Category:** Exercise
+
+**Description:** Provides 250 move use points applied to Jellymons and moves on your team in order until exhausted or fully replenished.
+***
+**Name:** Boflex Total System
+
+**Item Number:** JM75
+
+**Cost:** 10 Shells
+
+**Stack Count:** 10
+
+**Consumable:** Yes
+
+**Battle Exclusive:** No
+
+**Held by Jellymon:** No
+
+**Category:** Exercise
+
+**Description:** Provides 500 move use points applied to Jellymons and moves on your team in order until exhausted or fully replenished.
+***
+**Name:** Soul Siphon
+
+**Item Number:** JM76
+
+**Cost:** 10 Shells
+
+**Stack Count:** 25
+
+**Consumable:** Yes
+
+**Battle Exclusive:** No
+
+**Held by Jellymon:** No
+
+**Category:** Boost
+
+**Description:** Krabs will sell your soul for only 62 cents. Too bad the Dutchman will take you for free. This potion will decrease your HP stat.
+***
+**Name:** Tentacle Buzz Cut
+
+**Item Number:** JM77
+
+**Cost:** 10 Shells
+
+**Stack Count:** 25
+
+**Consumable:** Yes
+
+**Battle Exclusive:** No
+
+**Held by Jellymon:** No
+
+**Category:** Boost
+
+**Description:** Man up and shave your tentacles down to a size one clipper head. Recudes your stinger count.
+***
+**Name:** Liposuction
+
+**Item Number:** JM78
+
+**Cost:** 10 Shells
+
+**Stack Count:** 25
+
+**Consumable:** Yes
+
+**Battle Exclusive:** No
+
+**Held by Jellymon:** No
+
+**Category:** Boost
+
+**Description:** Suck the botox right out of your cheeks and reduce your skin thickness.
+***
+**Name:** Antivenom
+
+**Item Number:** JM79
+
+**Cost:** 10 Shells
+
+**Stack Count:** 25
+
+**Consumable:** Yes
+
+**Battle Exclusive:** No
+
+**Held by Jellymon:** No
+
+**Category:** Boost
+
+**Description:** Dip your stingers in the cool sense of antivenom to reduce their toxicity.
+***
+**Name:** Giant Rusty Anchor
+
+**Item Number:** JM80
+
+**Cost:** 10 Shells
+
+**Stack Count:** 25
+
+**Consumable:** Yes
+
+**Battle Exclusive:** No
+
+**Held by Jellymon:** No
+
+**Category:** Boost
+
+**Description:** Anchor! Anchor! I can't find my giant rusty anchor!!!!! Oh here it is... reduces your swimming speed.
+***
+**Name:** Giant Rusty Anchor
+
+**Item Number:** JM80
+
+**Cost:** 10 Shells
+
+**Stack Count:** 25
+
+**Consumable:** Yes
+
+**Battle Exclusive:** No
+
+**Held by Jellymon:** No
+
+**Category:** Boost
+
+**Description:** Anchor! Anchor! I can't find my giant rusty anchor!!!!! Oh here it is... reduces your swimming speed.
