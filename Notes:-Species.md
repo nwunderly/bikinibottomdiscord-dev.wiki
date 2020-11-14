@@ -58,15 +58,107 @@ Terrord:
   evo_mon: ?
   moves:
 
+Loki:
+  types: Shock, Mutant
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+    0: Lick, Sing, Ink Cloud
 
+Toots:
+  types: Sound
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+    0: ?
 
+Ballad:
+  types: Sound, Shock
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+    0: ?
 
+Bubly:
+  types: Bubble
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+    0: ?
 
+Fuzzydoo:
+  types: Shock
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+    0: ?
 
+Pinky:
+  types: Shock
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+    0: ?
 
+Blues:
+  types: Shock
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+    0: ?
 
+Jeffrey:
+  types: Mutant
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+    0: ?
 
+Met:
+  types: Mutant
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+    0: ?
 
+King Jellion:
+  types: Mutant
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+    0: ?
 
+Graffy:
+  types: Spooky, Mutant
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+    0: ?
 
+Battie:
+  types: Flying, Spooky
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+    0: ?
 
+Thwacky:
+  types: Fighting
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+    0: ?
+
+Hickie:
+  types: Sting
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+    0: ?
+
+Crook:
+  types: Spooky
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+    0: ?
