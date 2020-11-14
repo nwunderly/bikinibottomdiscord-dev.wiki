@@ -2,14 +2,12 @@
 
 ### TEMPLATE:
 ```
-#### {MON_NAME}:
-evo: lvl{LEVEL} {EVO_NAME}
-
-moves:
-- lvl{LEVEL} {MOVE_NAME}
-
-stats:
-- {STAT} {RANK}
+MON_NAME:
+  types: TYPE1,TYPE2
+  evo_lvl: LVL
+  evo_mon: EVO_NAME
+  moves:
+    0: MOVE1,MOVE2
 ```
 
 ***
