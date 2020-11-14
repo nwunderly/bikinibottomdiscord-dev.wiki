@@ -1,5 +1,5 @@
 # Royal Items
-**Name:** Rubber Gloves
+**Name:** Rubber Gloves 
 
 **Item Number:** NH00
 
@@ -87,3 +87,61 @@
 **Category:** Bribe
 
 **Description:** Buy your way into #mod-thots and send a single message
+
+# Jellymon Items
+
+**Name:** Glass Jar
+
+**Item Number:** JM10
+
+**Cost:** 3
+
+**Stack Count:** 50
+
+**Consumable:** Yes
+
+**Battle Exclusive:** Yes
+
+**Held by Jellymon:** No
+
+**Category:** Capture
+
+**Description:** Used to catch wild Jellymon!
+
+***
+**Name:** Thick Glass Jar
+
+**Item Number:** JM11
+
+**Cost:** 9
+
+**Stack Count:** 25
+
+**Consumable:** Yes
+
+**Battle Exclusive:** Yes
+
+**Held by Jellymon:** No
+
+**Category:** Capture
+
+**Description:** A Jar with higher catch odds than Glass Jars!
+
+***
+**Name:** Reinforced Glass Jar
+
+**Item Number:** JM12
+
+**Cost:** 27
+
+**Stack Count:** 10
+
+**Consumable:** Yes
+
+**Battle Exclusive:** Yes
+
+**Held by Jellymon:** No
+
+**Category:** Capture
+
+**Description:** A Jar with higher catch odds than Thick Glass Jars!
