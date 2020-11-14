@@ -62,7 +62,7 @@ _Royal items **only** affect server roles, rank experience, and shells (the serv
 **Description:** Eat your breakfast of nails without any milk for some sick reputation; i.e. double rank xp gains for 1 hour.
 
 ***
-**Name:** Bowl of Nails
+**Name:** Howard Blandy Aprentice
 
 **Item Number:** NH04
 
