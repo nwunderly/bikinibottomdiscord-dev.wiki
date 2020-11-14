@@ -4,7 +4,7 @@ Officially announced on October 9th, 2020, 'Shell Coins', or more commonly calle
 ***
 # Commands Info
 
-All of the following commands are used for both `Bank of Bikini Bottom #9854` and `Barg'n-Mart #9623` bots. You must have access to all of the channels before you can use these bots.
+All of the following commands are used for both `Bank of Bikini Bottom #9854` and `Barg'n-Mart #9623` bots. You must have access to all of the channels before you can use these commands.
 
 ### Bank of Bikini Bottom #9854 commands:
 
