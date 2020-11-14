@@ -32,9 +32,9 @@ All of the following commands are used for both `Bank of Bikini Bottom #9854` an
 
 **!mart** / **!store** - Shows the available items for sale in the store.
 
-**!mart (item name or page number)** / **!store (item name or page number)** - Quickly shows an item in the store.
+**!mart (item name or page number)** / **!store (item name or page number)** - Quickly shows an item from the store.
 
-**!buy [item number] (amount)** / **!purchase [item number] (amount)** - Quickly buys an item in the store.
+**!buy [item number] (amount)** / **!purchase [item number] (amount)** - Quickly buys an item from the store.
 ***
 
 
