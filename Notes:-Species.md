@@ -85,28 +85,28 @@ Bubly:
   evo_lvl: ?
   evo_mon: ?
   moves:
-    0: ?
+    0: bubble blow, water armor, counter
 
 Fuzzydoo:
   types: Shock
   evo_lvl: ?
   evo_mon: ?
   moves:
-    0: ?
+    0: Zap
 
 Pinky:
   types: Shock
   evo_lvl: ?
   evo_mon: ?
   moves:
-    0: ?
+    0: zap
 
 Blues:
   types: Shock
   evo_lvl: ?
   evo_mon: ?
   moves:
-    0: ?
+    0: scratch
 
 Jeffrey:
   types: Mutant
@@ -120,7 +120,7 @@ Met:
   evo_lvl: ?
   evo_mon: ?
   moves:
-    0: ?
+    0: drain, metronome
 
 King Jellion:
   types: Mutant
@@ -159,6 +159,13 @@ Hickie:
 
 Crook:
   types: Spooky
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+    0: ?
+
+Frostion:
+  types: Frost, Mutant
   evo_lvl: ?
   evo_mon: ?
   moves:
