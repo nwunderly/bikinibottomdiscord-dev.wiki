@@ -1221,3 +1221,7 @@ All Jellymon items are apart of `Jellymon #9372` bot
 **Category:** Boost
 
 **Description:** Anchor! Anchor! I can't find my giant rusty anchor!!!!! Oh here it is... reduces your swimming speed.
+***
+# Shop Images
+
+All items with pictures are downloadable [here.](https://drive.google.com/drive/folders/1JNAW55JUJWSUISbqRi65PXSfOyRtZZnL?usp=sharing) As of November 11th, 2020, not all items have pictures.
