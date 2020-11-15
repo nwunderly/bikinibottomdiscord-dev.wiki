@@ -57,28 +57,28 @@ Terrord:
   evo_lvl: ?
   evo_mon: ?
   moves:
-    0: Scratch , Leer
+    0: scratch , leer
 
 Loki:
   types: Shock, Mutant
   evo_lvl: ?
   evo_mon: ?
   moves:
-    0: Lick, Sing, Ink Cloud
+    0: lick, sing, ink cloud
 
 Toots:
   types: Sound
   evo_lvl: ?
   evo_mon: ?
   moves:
-    0: Metro Boomin, Sing
+    0: metro boomin, sing
 
 Ballad:
   types: Sound, Shock
   evo_lvl: ?
   evo_mon: ?
   moves:
-    0: Lick, Sing
+    0: lick, sing
 
 Bubly:
   types: Bubble
@@ -113,7 +113,7 @@ Jeffrey:
   evo_lvl: ?
   evo_mon: ?
   moves:
-    0: Lick, Growl
+    0: lick, growl
 
 Met:
   types: Mutant
