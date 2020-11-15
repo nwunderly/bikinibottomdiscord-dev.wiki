@@ -36,10 +36,11 @@ Sparks:
   moves:
 
 Met:
-  types:
+  types: Mutant
   evo_lvl: ?
   evo_mon: ?
   moves:
+    0: drain, metronome
 
 Dagare:
   types: sting
@@ -57,7 +58,7 @@ Terrord:
   evo_lvl: ?
   evo_mon: ?
   moves:
-    0: scratch , leer
+    0: scratch , leer, quick attack
 
 Loki:
   types: Shock, Mutant
@@ -115,58 +116,65 @@ Jeffrey:
   moves:
     0: lick, growl
 
-Met:
-  types: Mutant
-  evo_lvl: ?
-  evo_mon: ?
-  moves:
-    0: drain, metronome
-
 King Jellion:
   types: Mutant
   evo_lvl: ?
   evo_mon: ?
   moves:
-    0: ?
+    0: metronome, drain
 
 Graffy:
   types: Spooky, Mutant
   evo_lvl: ?
   evo_mon: ?
   moves:
-    0: ?
+    0: confusion, metronome, confuse ray
 
 Battie:
   types: Flying, Spooky
   evo_lvl: ?
   evo_mon: ?
   moves:
-    0: ?
+    0: peck, mirror move, screech
 
 Thwacky:
   types: Fighting
   evo_lvl: ?
   evo_mon: ?
   moves:
-    0: ?
+    0: bonk, counter, karate chop
 
 Hickie:
   types: Sting
   evo_lvl: ?
   evo_mon: ?
   moves:
-    0: ?
+    0: lick, lovely kiss
 
 Crook:
   types: Spooky
   evo_lvl: ?
   evo_mon: ?
   moves:
-    0: ?
+    0: tackle, leer
 
 Frostion:
   types: Frost, Mutant
   evo_lvl: ?
   evo_mon: ?
   moves:
-    0: ?
+    0: metronome, drain, aurora beam
+
+Bantler:
+  types: Frost, Bubble
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+    0: tackle, growl, horn attack
+
+Hauntly:
+  types: Spooky
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+    0: leech life, leer, ink cloud, confuse ray
