@@ -116,6 +116,8 @@ Jeffrey:
   moves:
     0: lick, growl
 
+// Some moves info might be wrong...
+
 King Jellion:
   types: Mutant
   evo_lvl: ?
@@ -128,21 +130,21 @@ Graffy:
   evo_lvl: ?
   evo_mon: ?
   moves:
-    0: confusion, metronome, confuse ray
+    0: confusion, metronome, confuse ray // ?
 
 Battie:
   types: Flying, Spooky
   evo_lvl: ?
   evo_mon: ?
   moves:
-    0: peck, mirror move, screech
+    0: peck, mirror move, screech // ?
 
 Thwacky:
   types: Fighting
   evo_lvl: ?
   evo_mon: ?
   moves:
-    0: bonk, counter, karate chop
+    0: bonk, counter, karate chop // ?
 
 Hickie:
   types: Sting
@@ -163,18 +165,32 @@ Frostion:
   evo_lvl: ?
   evo_mon: ?
   moves:
-    0: metronome, drain, aurora beam
+    0: metronome, drain, aurora beam // ?
 
 Bantler:
   types: Frost, Bubble
   evo_lvl: ?
   evo_mon: ?
   moves:
-    0: tackle, growl, horn attack
+    0: tackle, growl, horn attack // ?
 
 Hauntly:
   types: Spooky
   evo_lvl: ?
   evo_mon: ?
   moves:
-    0: leech life, leer, ink cloud, confuse ray
+    0: leech life, leer, ink cloud, confuse ray // ?
+
+Neptune:
+  types: Sting
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+    0: Scratch
+
+Kikoo:
+  types: ?
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+    0: ?
