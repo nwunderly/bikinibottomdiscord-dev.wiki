@@ -186,7 +186,7 @@ Neptune:
   evo_lvl: ?
   evo_mon: ?
   moves:
-    0: Scratch
+    0: scratch
 
 Kikoo:
   types: ?
@@ -194,3 +194,10 @@ Kikoo:
   evo_mon: ?
   moves:
     0: ?
+
+Misty:
+  types: Frost
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+    0: lick, lovely kiss, lullaby
