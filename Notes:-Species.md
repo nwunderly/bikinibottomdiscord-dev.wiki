@@ -201,3 +201,40 @@ Misty:
   evo_mon: ?
   moves:
     0: lick, lovely kiss, lullaby
+
+// For the ones below, I'm just gonna list all of the moves without the levels, because I don't know them yet.
+
+Swoly:
+  types: Fighting
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+    0: bonk, counter, karate chop, low sweep
+
+Touca:
+  types: Flying
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+    0: peck, mirror move, screech, supersonic
+
+Dremly:
+  types: Sound
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+    0: disable, leer, lullaby, reflect
+
+Swoly:
+  types: Fighting
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+    0: bonk, counter, karate chop, low sweep
+
+Beats:
+  types: Sound
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+    0: metro boomin, sing
