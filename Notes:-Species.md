@@ -130,7 +130,7 @@ Graffy:
   evo_lvl: ?
   evo_mon: ?
   moves:
-    0: confusion, metronome, confuse ray // ?
+    0: confusion, metronome, confuse ray, stun // ?
 
 Battie:
   types: Flying, Spooky
@@ -159,6 +159,7 @@ Crook:
   evo_mon: ?
   moves:
     0: tackle, leer
+    ?: confusion, confuse ray, lullaby
 
 Frostion:
   types: Frost, Mutant
@@ -224,6 +225,7 @@ Dremly:
   evo_mon: ?
   moves:
     0: disable, leer, lullaby, reflect
+    ?: thunder wave
 
 Swoly:
   types: Fighting
