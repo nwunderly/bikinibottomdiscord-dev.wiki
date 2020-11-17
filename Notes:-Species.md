@@ -101,6 +101,7 @@ Pinky:
   evo_mon: ?
   moves:
     0: zap
+    10: bubble blow
 
 Blues:
   types: Shock
