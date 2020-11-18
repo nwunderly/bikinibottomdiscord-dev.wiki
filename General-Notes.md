@@ -9,3 +9,5 @@
 `Some of the information I put in "Notes: Species" may be wrong, so if anyone could, please edit them for me because I don't have a big understanding on jellymon yet. Thanks. - No ob 11/15/20`
 
 `Just wanted to say thanks to Cheesy on discord for helping me with collecting all of the new jellymons! - No ob 11/17/20`
+
+`The jellymon page looks great! Didn't know you guys were working so hard. Keep it up! - rev 11/18/10`
