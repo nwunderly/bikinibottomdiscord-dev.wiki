@@ -7,7 +7,7 @@ MON_NAME:
   evo_lvl: LVL
   evo_mon: EVO_NAME
   moves:
-    0: MOVE1,MOVE2
+    0: MOVE1 ,MOVE2
 ```
 
 ***
@@ -20,7 +20,7 @@ Bulba:
   evo_lvl: 20
   evo_mon: Boxba
   moves:
-    0: defense curl,pound
+    0: defense curl, pound
     6: baby flame
 
 Boxba:
@@ -47,7 +47,7 @@ Dagare:
   evo_lvl: 20
   evo_mon: Terrord
   moves:
-    0: scratch,leer
+    0: scratch, leer
     9: quick attack
     14: sharpen
     17: stun
@@ -58,7 +58,7 @@ Terrord:
   evo_lvl: ?
   evo_mon: ?
   moves:
-    0: scratch , leer, quick attack
+    0: scratch, leer, quick attack
 
 Loki:
   types: Shock, Mutant
