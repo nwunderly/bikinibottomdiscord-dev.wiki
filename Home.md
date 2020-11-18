@@ -2,7 +2,7 @@
 
 ### Table of Contests
 
-[General Notes](https://github.com/nwunderly/bikinibottomdiscord-dev/wiki/General-Notes)
+[General Notes](https://github.com/nwunderly/bikinibottomdiscord-dev/wiki/Notes:-General)
 
 [Notes: Items](https://github.com/nwunderly/bikinibottomdiscord-dev/wiki/Notes:-Items)
 
@@ -10,4 +10,4 @@
 
 [Notes: Species](https://github.com/nwunderly/bikinibottomdiscord-dev/wiki/Notes:-Species)
 
-[Type Interactions](https://github.com/nwunderly/bikinibottomdiscord-dev/wiki/Type-Interactions)
+[Type Interactions](https://github.com/nwunderly/bikinibottomdiscord-dev/wiki/Notes:-Type-Interactions)
