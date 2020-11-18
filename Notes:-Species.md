@@ -1,13 +1,18 @@
 <sup>Put any info you find about particular jellymons that might be useful to add to the site</sup>
 
 ### TEMPLATE:
-```
+```yml
+# NOTES
+# use "#" for comments
+# mon names should be capitalized
+# type and move names should be lowercase
+
 MON_NAME:
-  types: TYPE1,TYPE2
+  types: TYPE1, TYPE2
   evo_lvl: LVL
   evo_mon: EVO_NAME
   moves:
-    0: MOVE1 ,MOVE2
+    0: MOVE1, MOVE2
 ```
 
 ***
@@ -36,7 +41,7 @@ Sparks:
   moves:
 
 Met:
-  types: Mutant
+  types: mutant
   evo_lvl: ?
   evo_mon: ?
   moves:
@@ -54,49 +59,49 @@ Dagare:
     19: pressure points
 
 Terrord:
-  types: sting,spooky
+  types: sting, spooky
   evo_lvl: ?
   evo_mon: ?
   moves:
     0: scratch, leer, quick attack
 
 Loki:
-  types: Shock, Mutant
+  types: shock, mutant
   evo_lvl: ?
   evo_mon: ?
   moves:
     0: lick, sing, ink cloud
 
 Toots:
-  types: Sound
+  types: sound
   evo_lvl: ?
   evo_mon: ?
   moves:
     0: metro boomin, sing
 
 Ballad:
-  types: Sound, Shock
+  types: sound, shock
   evo_lvl: ?
   evo_mon: ?
   moves:
     0: lick, sing
 
 Bubly:
-  types: Bubble
+  types: bubble
   evo_lvl: ?
   evo_mon: ?
   moves:
     0: bubble blow, water armor, counter
 
 Fuzzydoo:
-  types: Shock
+  types: shock
   evo_lvl: ?
   evo_mon: ?
   moves:
     0: Zap
 
 Pinky:
-  types: Shock
+  types: shock
   evo_lvl: ?
   evo_mon: ?
   moves:
@@ -104,14 +109,14 @@ Pinky:
     10: bubble blow
 
 Blues:
-  types: Shock
+  types: shock
   evo_lvl: ?
   evo_mon: ?
   moves:
     0: scratch
 
 Jeffrey:
-  types: Mutant
+  types: mutant
   evo_lvl: ?
   evo_mon: ?
   moves:
@@ -120,42 +125,42 @@ Jeffrey:
 // Some moves info might be wrong...
 
 King Jellion:
-  types: Mutant
+  types: mutant
   evo_lvl: ?
   evo_mon: ?
   moves:
     0: metronome, drain
 
 Graffy:
-  types: Spooky, Mutant
+  types: spooky, mutant
   evo_lvl: ?
   evo_mon: ?
   moves:
     0: confusion, metronome, confuse ray, stun // ?
 
 Battie:
-  types: Flying, Spooky
+  types: flying, spooky
   evo_lvl: ?
   evo_mon: ?
   moves:
     0: peck, mirror move, screech // ?
 
 Thwacky:
-  types: Fighting
+  types: fighting
   evo_lvl: ?
   evo_mon: ?
   moves:
     0: bonk, counter, karate chop // ?
 
 Hickie:
-  types: Sting
+  types: sting
   evo_lvl: ?
   evo_mon: ?
   moves:
     0: lick, lovely kiss
 
 Crook:
-  types: Spooky
+  types: spooky
   evo_lvl: ?
   evo_mon: ?
   moves:
@@ -163,28 +168,28 @@ Crook:
     ?: confusion, confuse ray, lullaby
 
 Frostion:
-  types: Frost, Mutant
+  types: frost, mutant
   evo_lvl: ?
   evo_mon: ?
   moves:
     0: metronome, drain, aurora beam // ?
 
 Bantler:
-  types: Frost, Bubble
+  types: frost, bubble
   evo_lvl: ?
   evo_mon: ?
   moves:
     0: tackle, growl, horn attack // ?
 
 Hauntly:
-  types: Spooky
+  types: spooky
   evo_lvl: ?
   evo_mon: ?
   moves:
     0: leech life, leer, ink cloud, confuse ray // ?
 
 Neptune:
-  types: Sting
+  types: sting
   evo_lvl: ?
   evo_mon: ?
   moves:
@@ -198,7 +203,7 @@ Kikoo:
     0: ?
 
 Misty:
-  types: Frost
+  types: frost
   evo_lvl: ?
   evo_mon: ?
   moves:
@@ -207,21 +212,21 @@ Misty:
 // For the ones below, I'm just gonna list all of the moves without the levels, because I don't know them yet.
 
 Swoly:
-  types: Fighting
+  types: fighting
   evo_lvl: ?
   evo_mon: ?
   moves:
     0: bonk, counter, karate chop, low sweep
 
 Touca:
-  types: Flying
+  types: flying
   evo_lvl: ?
   evo_mon: ?
   moves:
     0: peck, mirror move, screech, supersonic
 
 Dremly:
-  types: Sound
+  types: sound
   evo_lvl: ?
   evo_mon: ?
   moves:
@@ -229,14 +234,14 @@ Dremly:
     ?: thunder wave
 
 Swoly:
-  types: Fighting
+  types: fighting
   evo_lvl: ?
   evo_mon: ?
   moves:
     0: bonk, counter, karate chop, low sweep
 
 Beats:
-  types: Sound
+  types: sound
   evo_lvl: ?
   evo_mon: ?
   moves:
