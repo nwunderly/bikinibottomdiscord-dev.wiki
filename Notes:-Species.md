@@ -98,7 +98,7 @@ Fuzzydoo:
   evo_lvl: ?
   evo_mon: ?
   moves:
-    0: Zap
+    0: zap, bubble blow, harden, ink cloud // ?
 
 Pinky:
   types: shock
@@ -106,7 +106,7 @@ Pinky:
   evo_mon: ?
   moves:
     0: zap
-    10: bubble blow
+    10: bubble blow, harden // not sure about harden
 
 Blues:
   types: shock
@@ -172,7 +172,7 @@ Frostion:
   evo_lvl: ?
   evo_mon: ?
   moves:
-    0: metronome, drain, aurora beam // ?
+    0: metronome, drain, aurora beam, counter, haze // ?
 
 Bantler:
   types: frost, bubble
@@ -217,6 +217,7 @@ Swoly:
   evo_mon: ?
   moves:
     0: bonk, counter, karate chop, low sweep
+    15: frost punch, shocking punch, mega punch
 
 Touca:
   types: flying
@@ -246,3 +247,24 @@ Beats:
   evo_mon: ?
   moves:
     0: metro boomin, sing
+
+Shifter:
+  types: mutant
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+    0: transform
+
+Pucker:
+  types: shock
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+    0: lick, lovely kiss, lullaby, peck
+
+Crestie:
+  types: bubble, shock
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+    0: growl, quick attack, rest, shield weild, tackle
