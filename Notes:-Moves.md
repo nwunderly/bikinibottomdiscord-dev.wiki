@@ -1,13 +1,15 @@
 Special thanks to `Cheesy #6006` for letting me use his information. All credit goes to him.
 ***
+### Moves listed: 68/97
+
 Symbol | Name | Type | Effect | Max. Uses |
 -------|------|------|--------|-----------|
 ?|Acid| | | |
 ?|Attack Ritual| | | |
+💥/ (⚡)| Aurora Beam | Frost | Deals damage, may decrease speed. (Due to a bug, currently decreases attack.) | 20
 ?|Baby Flame| | | |
 ?|Barrier| | | |
 ?|Bite| | | |
-💥/ (⚡)| Aurora Beam | Frost | Deals damage, may decrease speed. (Due to a bug, currently decreases attack.) | 20
 💥 | Bonk | Fighting | Deals damage. | 30
 💥/ (⚡) | Bubble Blow | Bubble | Deals damage, may decrease speed. | 30
 ⁉️ | Confuse Ray | Spooky | May cause confusion. | 10
@@ -68,7 +70,7 @@ Symbol | Name | Type | Effect | Max. Uses |
 💉|Venom|Sting|Poisons the target, dealing damage over time.|10
 ?|Vice Grip| | | |
 ?|Voodoo| | | |
-?|Water Armor|Bubble|Raises defense|40
+🛡️⏫|Water Armor|Bubble|Increases defense.|40
 💥/ ⚡|Zap|Shock|Deals low damage, may paralyze.|30
 ***
 ## Cheesy's google sheet can be found [here.](https://docs.google.com/spreadsheets/d/1yv1GbcSs_s6a72y_T8Gw-vFGZEfCUzGdjsWGuX35rX8/edit#gid=1085270672)
