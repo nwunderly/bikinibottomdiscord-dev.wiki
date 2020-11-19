@@ -13,7 +13,9 @@ Symbol(s) | Effect | Description
 ⁉️|Confusion|Chance to hit your target, but the chance to hit yourself.
 💉|DOT (Damage Over Time)|Deals damage gradually as turns pass.
 🦵|Flinching| 
-⚡|Paralysis|Decreases speed by 50%
+⚡|Paralysis|Decreases speed by 50%.
+👟⏫|Speed Up| Increases speed.
+👟🔻|Speed Up| Decreases speed.
 💤|Sleep|60% chance to awake, 40% chance to miss. (Wears off after 7 moves.)
 🥶|Freeze|Similar to sleep, lower chance to unfreeze. (Doesn't wear off after a turn limit.)
 💚|Healing|Recovers health.
