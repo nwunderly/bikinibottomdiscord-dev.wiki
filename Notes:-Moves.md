@@ -1,1 +1,74 @@
-<sup>Info for each move, with anything you find out about its type, what mons can learn it, how much damage it does, accuracy, additional effects, etc.</sup>
+Special thanks to `Cheesy #6006` for letting me use his information. All credit goes to him.
+***
+Symbol | Name | Type | Effect | Max. Uses |
+-------|------|------|--------|-----------|
+?|Acid| | | |
+?|Attack Ritual| | | |
+?|Baby Flame| | | |
+?|Barrier| | | |
+?|Bite| | | |
+💥/ (⚡)| Aurora Beam | Frost | Deals damage, may decrease speed. (Due to a bug, currently decreases attack.) | 20
+💥 | Bonk | Fighting | Deals damage. | 30
+💥/ (⚡) | Bubble Blow | Bubble | Deals damage, may decrease speed. | 30
+⁉️ | Confuse Ray | Spooky | May cause confusion. | 10
+💥/ ⁉️ | Confusion | Spooky | Deals damage, may cause confusion.| 25
+💥/ 🔮 | Counter | Fighting | If hit with a Physical move, counter with twice as much damage. | 20
+?|Defense Curl| | | |
+🔮 | Disable | Spooky | Potentially disables the opponent's previous move. | 20
+💥/ 💚 | Drain | Mutant | Deals damage, recovers 20% health. | 20
+?|Fell Sting| | | |
+?|Frost Beam| | | |
+💥/ 🥶 | Frost Punch | Frost | Deals damage, may freeze. | 15
+⚔️🔻|Growl|Sound|Lowers attack.|40
+🛡️⏫|Harden|Mutant|Increases defense.|30
+🔮|Haze|Frost|Resets all stat changes for the user and the opponent.|30
+💥/ 🦵|Headbutt| |Deal damage, may cause flinching.|15
+💥|Horn Attack|Mutant|Deals damage.|25
+🎯🔻|Ink Cloud|Spooky|Lowers attack accuracy.|15
+💥|Karate Chop|Fighting|Deals moderate damage.|25
+💥/ 💚|Leech Life|Spooky|Deals damage, recovers 10% health.|15
+🛡️🔻|Leer|Spooky|Lowers defense.|30
+💥/ ⚡|Lick|Spooky|Deals low damage, may paralyze.|30
+💤|Lovely Kiss|Mutant|May inflict sleep.|10
+💥/ 🦵|Low Sweep|Fighting|Deals damage, may cause flinching.|20
+💤|Lullaby|Spooky|May inflict sleep.|20
+⚔️⏫|Meditate|Physical|Increases attack.|15
+💥|Mega Punch|Fighting|Deals strong damage.|20
+💥|Metro Boomin'|Sound|Deals damage.|15
+🔮|Metronome|Mutant|Performs a random move.|10
+🔮|Mirror Move|Flying|Performs the opponent's previous move.|20
+?|Nightmare| | | |
+💥|Peck|Flying|Deals damage.|35
+?|Poison Sting| | | |
+?|Poison Wrap| | | |
+?|Pound| | | |
+🔮|Pressure Points|Fighting|May increase the likelihood of landing a critical hit.|30
+💥|Quick Attack|Fighting|Deals damage.|30
+💚|Recover| |Recovers 50% health.| |
+? |Reflect|Mutant|Reduces damage received from Physical attacks, lasting for 5 turns.| 
+💚|Rest|Fighting|Recovers all health, but spend 2 turns resting afterwards.|10
+💥/ 🦵|Rolling Backfist|Fighting|Deals damage, may cause flinching.|15
+💥|Scratch|Sting|Deals damage.|35
+🛡️🔻|Screech|Sound|Lowers defense.|40
+⚔️⏫|Sharpen|Sting|Increases attack.|30
+🔮|Shield Wield| |Increases defense and attack, but lowers speed.|5
+💤|Sing|Sound|May inflict sleep.|15
+?|Skyward Throw| | | |
+?|Slash| |Deals damage.| 
+?|Sleeper Hold| | | |
+💥|Stun|Mutant|Deals damage.|30
+?|Submission| | | |
+⁉️|Supersonic|Sound|May cause confusion.|20
+💥/ ⚡|Shocking Punch|Shock|Deals damage, may paralyze.|15
+💥|Tackle|Fighting|Deals damage.|35
+?|Thunderbolt| | | |
+⚡|Thunder Wave|Shock|May paralyze.|20
+?|Thwack| | | |
+🔮|Transform|Mutant|The user takes on the form and abilities of their opponent.|10
+💉|Venom|Sting|Poisons the target, dealing damage over time.|10
+?|Vice Grip| | | |
+?|Voodoo| | | |
+?|Water Armor|Bubble|Raises defense|40
+💥/ ⚡|Zap|Shock|Deals low damage, may paralyze.|30
+***
+## Cheesy's google sheet can be found [here.](https://docs.google.com/spreadsheets/d/1yv1GbcSs_s6a72y_T8Gw-vFGZEfCUzGdjsWGuX35rX8/edit#gid=1085270672)
