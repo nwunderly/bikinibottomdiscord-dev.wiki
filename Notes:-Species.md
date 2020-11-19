@@ -35,10 +35,10 @@ Boxba:
   moves:
 
 Sparks:
-  types:
+  types: shock
   evo_lvl: ?
   evo_mon: ?
-  moves:
+  moves: zap
 
 Met:
   types: mutant
