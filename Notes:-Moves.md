@@ -1,4 +1,4 @@
-Special thanks to `Cheesy #6006` for letting me use his information. All credit goes to him.
+_**Special thanks to `Cheesy #6006` for letting me use his information. All credit goes to him.**_
 ***
 ### Moves listed: 68/97
 
