@@ -23,27 +23,28 @@ Symbol(s) | Effect | Description
 
 Symbol | Name | Type | Effect | Max. Uses |
 -------|------|------|--------|-----------|
-?|Acid| | | |
-?|Attack Ritual| | | |
+💥/ 🛡️🔻|Acid|Sting|Deals damage, may lower defense.|30
+-|Attack Ritual| | | |
 💥/ (⚡)| Aurora Beam | Frost | Deals damage, may decrease speed. (Due to a bug, currently decreases attack.) | 20
-?|Baby Flame| | | |
-?|Barrier| | | |
-?|Bite| | | |
+-|Baby Flame| | | |
+-|Barrier| | | |
+-|Bite| | | |
 💥 | Bonk | Fighting | Deals damage. | 30
 💥/ (⚡) | Bubble Blow | Bubble | Deals damage, may decrease speed. | 30
 ⁉️ | Confuse Ray | Spooky | May cause confusion. | 10
 💥/ ⁉️ | Confusion | Spooky | Deals damage, may cause confusion.| 25
 💥/ 🔮 | Counter | Fighting | If hit with a Physical move, counter with twice as much damage. | 20
-?|Defense Curl| | | |
+-|Defense Curl| | | |
 🔮 | Disable | Spooky | Potentially disables the opponent's previous move. | 20
 💥/ 💚 | Drain | Mutant | Deals damage, recovers 20% health. | 20
-?|Fell Sting| | | |
-?|Frost Beam| | | |
+💥/ 🔮|Fell Stinger|Sting|Deals high damage, but the user faints afterwards.|5
+-|Frost Beam| | | |
 💥/ 🥶 | Frost Punch | Frost | Deals damage, may freeze. | 15
 ⚔️🔻|Growl|Sound|Lowers attack.|40
+-|Gust| | | |
 🛡️⏫|Harden|Mutant|Increases defense.|30
 🔮|Haze|Frost|Resets all stat changes for the user and the opponent.|30
-💥/ 🦵|Headbutt| |Deal damage, may cause flinching.|15
+💥/ 🦵|Headbutt|Fighting|Deal damage, may cause flinching.|15
 💥|Horn Attack|Mutant|Deals damage.|25
 🎯🔻|Ink Cloud|Spooky|Lowers attack accuracy.|15
 💥|Karate Chop|Fighting|Deals moderate damage.|25
@@ -58,37 +59,37 @@ Symbol | Name | Type | Effect | Max. Uses |
 💥|Metro Boomin'|Sound|Deals damage.|15
 🔮|Metronome|Mutant|Performs a random move.|10
 🔮|Mirror Move|Flying|Performs the opponent's previous move.|20
-?|Nightmare| | | |
+-|Nightmare| | | |
 💥|Peck|Flying|Deals damage.|35
-?|Poison Sting| | | |
-?|Poison Wrap| | | |
-?|Pound| | | |
+-|Poison Sting| | | |
+-|Poison Wrap| | | |
+💥|Pound|Fighting|Deals damage.|35
 🔮|Pressure Points|Fighting|May increase the likelihood of landing a critical hit.|30
 💥|Quick Attack|Fighting|Deals damage.|30
 💚|Recover| |Recovers 50% health.| |
-? |Reflect|Mutant|Reduces damage received from Physical attacks, lasting for 5 turns.| 
+🛡️⏫|Reflect|Mutant|Reduces damage received from Physical attacks, lasting for 5 turns.|20
 💚|Rest|Fighting|Recovers all health, but spend 2 turns resting afterwards.|10
 💥/ 🦵|Rolling Backfist|Fighting|Deals damage, may cause flinching.|15
 💥|Scratch|Sting|Deals damage.|35
 🛡️🔻|Screech|Sound|Lowers defense.|40
 ⚔️⏫|Sharpen|Sting|Increases attack.|30
-🔮|Shield Wield| |Increases defense and attack, but lowers speed.|5
+🔮|Shield Wield|Fighting|Increases defense and attack, but lowers speed.|5
 💤|Sing|Sound|May inflict sleep.|15
-?|Skyward Throw| | | |
-?|Slash| |Deals damage.| 
-?|Sleeper Hold| | | |
+-|Skyward Throw| | | |
+-|Slash| |Deals damage.| 
+-|Sleeper Hold| | | |
 💥|Stun|Mutant|Deals damage.|30
-?|Submission| | | |
+-|Submission| | | |
 ⁉️|Supersonic|Sound|May cause confusion.|20
 💥/ ⚡|Shocking Punch|Shock|Deals damage, may paralyze.|15
 💥|Tackle|Fighting|Deals damage.|35
-?|Thunderbolt| | | |
+-|Thunderbolt| | | |
 ⚡|Thunder Wave|Shock|May paralyze.|20
-?|Thwack| | | |
+-|Thwack| | | |
 🔮|Transform|Mutant|The user takes on the form and abilities of their opponent.|10
 💉|Venom|Sting|Poisons the target, dealing damage over time.|10
-?|Vice Grip| | | |
-?|Voodoo| | | |
+-|Vice Grip| | | |
+-|Voodoo| | | |
 🛡️⏫|Water Armor|Bubble|Increases defense.|40
 💥/ ⚡|Zap|Shock|Deals low damage, may paralyze.|30
 ***
