@@ -2,7 +2,7 @@ _**Special thanks to `Cheesy #6006` for letting me use his information. All cred
 ***
 ### Symbol key
 
-Symbol | Effect | Description
+Symbol(s) | Effect | Description
 -------|--------|------------|
 💥|Damage|Inflicts damage.
 🎯🔻|Accuracy Down|Decreases the chances to land a hit.
