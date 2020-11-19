@@ -60,6 +60,7 @@ Symbol | Name | Type | Effect | Max. Uses |
 🔮|Metronome|Mutant|Performs a random move.|10
 🔮|Mirror Move|Flying|Performs the opponent's previous move.|20
 -|Nightmare| | | |
+👟⏫|Parkour|Mutant|Increases speed.|30
 💥|Peck|Flying|Deals damage.|35
 💉|Poison Sting| |Deals damage, may poison, dealing damage over time.| 
 -|Poison Wrap| | | |
