@@ -1,5 +1,24 @@
 _**Special thanks to `Cheesy #6006` for letting me use his information. All credit goes to him.**_
 ***
+### Symbol key
+
+Symbol | Effect | Description
+-------|--------|------------|
+💥|Damage|Inflicts damage.
+🎯🔻|Accuracy Down|Decreases the chances to land a hit.
+⚔️⏫|Attack Up|Increases damage dealt.
+⚔️🔻|Attack Down|Decreases damage dealt.
+🛡️⏫|Defense Up|Reduces damage received
+🛡️🔻|Defense Down|Increases damage received
+⁉️|Confusion|Chance to hit your target, but the chance to hit yourself.
+💉|DOT (Damage Over Time)|Deals damage gradually as turns pass.
+🦵|Flinching|Chance for your jellymon to hit itself
+⚡|Paralysis|Decreases speed by 50%
+💤|Sleep|60% chance to awake, 40% chance to miss. (Wears off after 7 moves.)
+🥶|Freeze|Similar to sleep, lower chance to unfreeze. (Doesn't wear off after a turn limit.)
+💚|Healing|Recovers health.
+🔮|Unique|Move has a unique skill or doesn't fall into a specific category.
+
 ### Moves listed: 68/97
 
 Symbol | Name | Type | Effect | Max. Uses |
