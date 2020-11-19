@@ -14,6 +14,7 @@ NOTES:
 - shock -> spooky,flying = 0x
 - bubble -> sting,frost = 2x
 - dragon -> misty (frost? sound?) = 2x
+- `"Not sure how the wiki handles type info, but it seems Frosty moves are good against Spooky or Mutant. Not sure which."` - Cheesy #6006. Needs more testing
 
 TYPE CHART:
 
