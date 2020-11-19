@@ -122,7 +122,7 @@ Jeffrey:
   moves:
     0: lick, growl
 
-// Some moves info might be wrong...
+# Some moves info might be wrong...
 
 King Jellion:
   types: mutant
@@ -209,7 +209,9 @@ Misty:
   moves:
     0: lick, lovely kiss, lullaby
 
-// For the ones below, I'm just gonna list all of the moves without the levels, because I don't know them yet.
+# For the ones below, I'm just gonna list all of the moves without the levels, because I don't know them yet.
+
+# Thanks to cheesy on this one
 
 Swoly:
   types: fighting
