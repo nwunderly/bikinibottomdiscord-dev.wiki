@@ -61,7 +61,7 @@ Symbol | Name | Type | Effect | Max. Uses |
 🔮|Mirror Move|Flying|Performs the opponent's previous move.|20
 -|Nightmare| | | |
 💥|Peck|Flying|Deals damage.|35
--|Poison Sting| | | |
+💉|Poison Sting| |Deals damage, may poison, dealing damage over time.| 
 -|Poison Wrap| | | |
 💥|Pound|Fighting|Deals damage.|35
 🔮|Pressure Points|Fighting|May increase the likelihood of landing a critical hit.|30
