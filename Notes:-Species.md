@@ -38,7 +38,7 @@ Sparks:
   types: shock
   evo_lvl: ?
   evo_mon: ?
-  moves: zap
+  moves: parkour, zap
 
 Met:
   types: mutant
