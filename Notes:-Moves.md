@@ -12,7 +12,7 @@ Symbol(s) | Effect | Description
 🛡️🔻|Defense Down|Increases damage received
 ⁉️|Confusion|Chance to hit your target, but the chance to hit yourself.
 💉|DOT (Damage Over Time)|Deals damage gradually as turns pass.
-🦵|Flinching|Chance for your jellymon to hit itself
+🦵|Flinching| 
 ⚡|Paralysis|Decreases speed by 50%
 💤|Sleep|60% chance to awake, 40% chance to miss. (Wears off after 7 moves.)
 🥶|Freeze|Similar to sleep, lower chance to unfreeze. (Doesn't wear off after a turn limit.)
@@ -87,7 +87,7 @@ Symbol | Name | Type | Effect | Max. Uses |
 ⚡|Thunder Wave|Shock|May paralyze.|20
 -|Thwack| | | |
 🔮|Transform|Mutant|The user takes on the form and abilities of their opponent.|10
-💉|Venom|Sting|Poisons the target, dealing damage over time.|10
+💉|Venom|Sting|Poisons the opponent, dealing damage over time.|10
 -|Vice Grip| | | |
 -|Voodoo| | | |
 🛡️⏫|Water Armor|Bubble|Increases defense.|40
