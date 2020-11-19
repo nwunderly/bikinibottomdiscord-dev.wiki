@@ -11,3 +11,5 @@
 `Just wanted to say thanks to Cheesy on discord for helping me with collecting all of the new jellymons! - No ob 11/17/20`
 
 `The jellymon page looks great! Didn't know you guys were working so hard. Keep it up! - rev 11/18/10`
+
+`I'm currently looking into finishing the moves chart with Cheesy. I'm not sure how long it would take, but it'll probably be done before the species page is done. - No ob 11/18/20`
