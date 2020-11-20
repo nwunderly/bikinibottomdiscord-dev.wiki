@@ -45,6 +45,7 @@ Symbol | Name | Type | Effect | Max. Uses |
 -|Frost Beam| | | |
 💥/ 🥶 | Frost Punch | Frost | Deals damage, may freeze. | 15
 ⚔️🔻|Growl|Sound|Lowers attack.|40
+🔮|Growth| |Increases special.| 
 -|Gust| | | |
 🛡️⏫|Harden|Mutant|Increases defense.|30
 🔮|Haze|Frost|Resets all stat changes for the user and the opponent.|30
@@ -59,6 +60,7 @@ Symbol | Name | Type | Effect | Max. Uses |
 💥/ 🦵|Low Sweep|Fighting|Deals damage, may cause flinching.|20
 💤|Lullaby|Spooky|May inflict sleep.|20
 ⚔️⏫|Meditate|Physical|Increases attack.|15
+-|Mega Drain| | | |
 💥|Mega Punch|Fighting|Deals strong damage.|20
 💥|Metro Boomin'|Sound|Deals damage.|15
 🔮|Metronome|Mutant|Performs a random move.|10
@@ -66,8 +68,8 @@ Symbol | Name | Type | Effect | Max. Uses |
 -|Nightmare| | | |
 👟⏫|Parkour|Mutant|Increases speed.|30
 💥|Peck|Flying|Deals damage.|35
-💉|Poison Sting| |Deals damage, may poison, dealing damage over time.| 
--|Poison Wrap| | | |
+💉|Poison Sting| | | 
+💉|Poison Wrap|Sting|Deals damage, may poison, dealing damage over time.|20
 💥|Pound|Fighting|Deals damage.|35
 🔮|Pressure Points|Fighting|May increase the likelihood of landing a critical hit.|30
 💥|Quick Attack|Fighting|Deals damage.|30
@@ -96,6 +98,7 @@ Symbol | Name | Type | Effect | Max. Uses |
 -|Vice Grip| | | |
 -|Voodoo| | | |
 🛡️⏫|Water Armor|Bubble|Increases defense.|40
+-|Water Hammer| | | |
 💥/ ⚡|Zap|Shock|Deals low damage, may paralyze.|30
 ***
 ## Cheesy's google sheet can be found [here.](https://docs.google.com/spreadsheets/d/1yv1GbcSs_s6a72y_T8Gw-vFGZEfCUzGdjsWGuX35rX8/edit#gid=1085270672)
