@@ -21,7 +21,7 @@ Symbol(s) | Effect | Description
 💚|Healing|Recovers health.
 🔮|Unique|Move has a unique skill or doesn't fall into a specific category.
 
-### Moves listed: 68/97
+### Moves listed: 78/97
 
 Symbol | Name | Type | Effect | Max. Uses |
 -------|------|------|--------|-----------|
