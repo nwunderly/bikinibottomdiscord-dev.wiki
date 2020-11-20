@@ -63,7 +63,11 @@ Terrord:
   evo_lvl: ?
   evo_mon: ?
   moves:
-    0: scratch, leer, quick attack
+    0: scratch, leer
+    9: quick attack
+    14: sharpen
+    17: stun
+    19: pressure points
 
 Loki:
   types: shock, mutant
@@ -106,7 +110,9 @@ Pinky:
   evo_mon: ?
   moves:
     0: zap
-    10: bubble blow, harden // not sure about harden
+    10: bubble blow
+    12: harden
+    15: ink cloud
 
 Blues:
   types: shock
@@ -114,6 +120,7 @@ Blues:
   evo_mon: ?
   moves:
     0: scratch
+    10: leech life
 
 Jeffrey:
   types: mutant
@@ -130,6 +137,7 @@ King Jellion:
   evo_mon: ?
   moves:
     0: metronome, drain
+    9: Headbutt
 
 Graffy:
   types: spooky, mutant
@@ -144,6 +152,7 @@ Battie:
   evo_mon: ?
   moves:
     0: peck, mirror move, screech // ?
+    10: supersonic
 
 Thwacky:
   types: fighting
@@ -151,6 +160,7 @@ Thwacky:
   evo_mon: ?
   moves:
     0: bonk, counter, karate chop // ?
+    10: low sweep
 
 Hickie:
   types: sting
@@ -165,7 +175,9 @@ Crook:
   evo_mon: ?
   moves:
     0: tackle, leer
-    ?: confusion, confuse ray, lullaby
+    ?: confusion
+    8: confuse ray
+    12: lullaby
 
 Frostion:
   types: frost, mutant
@@ -193,7 +205,10 @@ Neptune:
   evo_lvl: ?
   evo_mon: ?
   moves:
-    0: scratch, leech life, meditate // ?
+    0: scratch
+    10: leech life
+    12: meditate
+    15: recover
 
 Kikoo:
   types: ?
