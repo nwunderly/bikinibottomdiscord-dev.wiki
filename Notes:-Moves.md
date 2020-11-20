@@ -33,12 +33,14 @@ Symbol | Name | Type | Effect | Max. Uses |
 -|Bite| | | |
 💥 | Bonk | Fighting | Deals damage. | 30
 💥/ (⚡) | Bubble Blow | Bubble | Deals damage, may decrease speed. | 30
+-|Burning Sky Smash| | | |
 ⁉️ | Confuse Ray | Spooky | May cause confusion. | 10
 💥/ ⁉️ | Confusion | Spooky | Deals damage, may cause confusion.| 25
 💥/ 🔮 | Counter | Fighting | If hit with a Physical move, counter with twice as much damage. | 20
 -|Defense Curl| | | |
 🔮 | Disable | Spooky | Potentially disables the opponent's previous move. | 20
 💥/ 💚 | Drain | Mutant | Deals damage, recovers 20% health. | 20
+-|Drill Peck| | | |
 💥/ 🔮|Fell Stinger|Sting|Deals high damage, but the user faints afterwards.|5
 -|Frost Beam| | | |
 💥/ 🥶 | Frost Punch | Frost | Deals damage, may freeze. | 15
@@ -69,7 +71,7 @@ Symbol | Name | Type | Effect | Max. Uses |
 💥|Pound|Fighting|Deals damage.|35
 🔮|Pressure Points|Fighting|May increase the likelihood of landing a critical hit.|30
 💥|Quick Attack|Fighting|Deals damage.|30
-💚|Recover| |Recovers 50% health.| |
+💚|Recover|Mutant|Recovers 50% health.|10
 🛡️⏫|Reflect|Mutant|Reduces damage received from Physical attacks, lasting for 5 turns.|20
 💚|Rest|Fighting|Recovers all health, but spend 2 turns resting afterwards.|10
 💥/ 🦵|Rolling Backfist|Fighting|Deals damage, may cause flinching.|15
