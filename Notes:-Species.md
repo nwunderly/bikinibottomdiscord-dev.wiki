@@ -222,7 +222,8 @@ Misty:
   evo_lvl: ?
   evo_mon: ?
   moves:
-    0: lick, lovely kiss, lullaby
+    0: lick, lovely kiss, lullaby // ?
+    13: peck
 
 # For the ones below, I'm just gonna list all of the moves without the levels, because I don't know them yet.
 
