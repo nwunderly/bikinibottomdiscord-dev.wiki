@@ -57,6 +57,8 @@ Royal items **only** affect server roles, rank experience, and shells (the serve
 
 **Description:** Get some gloves and get a better grip on your next spatula pull. Is used immediately.
 
+![Rubber Gloves](https://raw.githubusercontent.com/nwunderly/bikinibottomdiscord-dev/master/assets/Royal%20Items/NH00.png)
+
 ***
 **Name:** Walkie Talkie
 
@@ -71,6 +73,8 @@ Royal items **only** affect server roles, rank experience, and shells (the serve
 **Category:** Chance
 
 **Description:** Have your best friend give you guidance on your next boating test!
+
+![Walkie Talkie](https://raw.githubusercontent.com/nwunderly/bikinibottomdiscord-dev/master/assets/Royal%20Items/NH01.png)
 
 ***
 **Name:** Wool Sock
@@ -87,6 +91,8 @@ Royal items **only** affect server roles, rank experience, and shells (the serve
 
 **Description:** Put a sock over your head and try to rob the bank for double currency gains for 1 hour.
 
+![Wool Sock](https://raw.githubusercontent.com/nwunderly/bikinibottomdiscord-dev/master/assets/Royal%20Items/NH02.png)
+
 ***
 **Name:** Bowl of Nails
 
@@ -101,6 +107,8 @@ Royal items **only** affect server roles, rank experience, and shells (the serve
 **Category:** Experience
 
 **Description:** Eat your breakfast of nails without any milk for some sick reputation; i.e. double rank xp gains for 1 hour.
+
+![Bowl of Nails](https://raw.githubusercontent.com/nwunderly/bikinibottomdiscord-dev/master/assets/Royal%20Items/NH03.png)
 
 ***
 **Name:** Howard Blandy Aprentice
@@ -117,6 +125,8 @@ Royal items **only** affect server roles, rank experience, and shells (the serve
 
 **Description:** Buy a vanity role with your coins. Each time this is purchased the cost goes up. Anyone can purchase it.
 
+![Howard Balndy Aprentice](https://raw.githubusercontent.com/nwunderly/bikinibottomdiscord-dev/master/assets/Royal%20Items/NH04.png)
+
 ***
 **Name:** Hall Pass
 
@@ -131,6 +141,8 @@ Royal items **only** affect server roles, rank experience, and shells (the serve
 **Category:** Bribe
 
 **Description:** Buy your way into #mod-thots and send a single message
+
+![Hall Pass](https://raw.githubusercontent.com/nwunderly/bikinibottomdiscord-dev/master/assets/Royal%20Items/NH05.png)
 
 # **Jellymon Items**
 
@@ -156,6 +168,8 @@ All Jellymon items are apart of `Jellymon #9372` bot
 
 **Description:** Used to catch wild Jellymon!
 
+![Glass Jar](https://raw.githubusercontent.com/nwunderly/bikinibottomdiscord-dev/master/assets/Jellymon%20Items/JM10.png)
+
 ***
 **Name:** Thick Glass Jar
 
@@ -175,6 +189,8 @@ All Jellymon items are apart of `Jellymon #9372` bot
 
 **Description:** A Jar with higher catch odds than Glass Jars!
 
+![https://raw.githubusercontent.com/nwunderly/bikinibottomdiscord-dev/master/assets/Jellymon%20Items/JM11.png](Thick Glass Jar)
+
 ***
 **Name:** Reinforced Glass Jar
 
@@ -193,6 +209,8 @@ All Jellymon items are apart of `Jellymon #9372` bot
 **Category:** Capture
 
 **Description:** A Jar with higher catch odds than Thick Glass Jars!
+
+![Reinforced Glass Jar](https://raw.githubusercontent.com/nwunderly/bikinibottomdiscord-dev/master/assets/Jellymon%20Items/JM12.png)
 
 ***
 **Name:** Jellyfish Jam
@@ -266,6 +284,8 @@ All Jellymon items are apart of `Jellymon #9372` bot
 **Category:** Multiplier
 
 **Description:** Multiply the base power of Shock moves by 1.2
+
+![AAA Battery](https://raw.githubusercontent.com/nwunderly/bikinibottomdiscord-dev/master/assets/Jellymon%20Items/JM17.png)
 ***
 **Name:** Bubble Buddy
 
@@ -302,6 +322,8 @@ All Jellymon items are apart of `Jellymon #9372` bot
 **Category:** Multiplier
 
 **Description:** Multiply the base power of Sting moves by 1.2
+
+![Sewing Needle](https://raw.githubusercontent.com/nwunderly/bikinibottomdiscord-dev/master/assets/Jellymon%20Items/JM19.png)
 ***
 **Name:** Vibrant Goo
 
@@ -1203,6 +1225,8 @@ All Jellymon items are apart of `Jellymon #9372` bot
 **Category:** Boost
 
 **Description:** Dip your stingers in the cool sense of antivenom to reduce their toxicity.
+
+![Antivenom](https://raw.githubusercontent.com/nwunderly/bikinibottomdiscord-dev/master/assets/Jellymon%20Items/JM79.png)
 ***
 **Name:** Giant Rusty Anchor
 
@@ -1221,6 +1245,8 @@ All Jellymon items are apart of `Jellymon #9372` bot
 **Category:** Boost
 
 **Description:** Anchor! Anchor! I can't find my giant rusty anchor!!!!! Oh here it is... reduces your swimming speed.
+
+![Anchor](https://raw.githubusercontent.com/nwunderly/bikinibottomdiscord-dev/master/assets/Jellymon%20Items/JM80.png)
 ***
 # Unbuyable Items
 These items can only acquired by doing special activities or joining giveaways. You **cannot **buy any of these items in the Barg'n-Mart store.
@@ -1237,7 +1263,7 @@ These items can only acquired by doing special activities or joining giveaways. 
 
 **Description:** A jar that has a 100% to capture any jellymon!
 
-![Image of Mindy's Glass Jar](https://i.poxgur.com/zRsyqN.png)
+![Image of Mindy's Glass Jar](https://raw.githubusercontent.com/nwunderly/bikinibottomdiscord-dev/master/assets/Jellymon%20Items/Mindy%20Jar.png)
 ***
 
 # Shop Images
