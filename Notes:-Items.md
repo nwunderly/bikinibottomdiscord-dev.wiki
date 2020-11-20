@@ -1249,7 +1249,7 @@ All Jellymon items are apart of `Jellymon #9372` bot
 ![Anchor](https://raw.githubusercontent.com/nwunderly/bikinibottomdiscord-dev/master/assets/Jellymon%20Items/JM80.png)
 ***
 # Unbuyable Items
-These items can only acquired by doing special activities or joining giveaways. You **cannot **buy any of these items in the Barg'n-Mart store.
+These items can only acquired by doing special activities or joining giveaways. You **cannot** buy any of these items in the Barg'n-Mart store.
 ***
 **Name:** Mindy's Glass Jar
 
