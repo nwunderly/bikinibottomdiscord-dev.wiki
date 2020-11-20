@@ -175,7 +175,7 @@ Crook:
   evo_mon: ?
   moves:
     0: tackle, leer
-    ?: confusion
+    >7: confusion
     8: confuse ray
     12: lullaby
 
