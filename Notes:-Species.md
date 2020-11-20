@@ -193,7 +193,7 @@ Neptune:
   evo_lvl: ?
   evo_mon: ?
   moves:
-    0: scratch
+    0: scratch, leech life, meditate // ?
 
 Kikoo:
   types: ?
@@ -270,3 +270,10 @@ Crestie:
   evo_mon: ?
   moves:
     0: growl, quick attack, rest, shield weild, tackle
+
+Roial:
+  types: sting
+  evo_lvl: LVL
+  evo_mon: EVO_NAME
+  moves:
+    0: scratch, leech life, meditate, recover
