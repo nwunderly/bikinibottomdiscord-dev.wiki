@@ -20,6 +20,8 @@ MON_NAME:
 ```yml
 #####################################################
 
+Jellymons listed: 35 / 67
+
 Bulba:
   types: fighting
   evo_lvl: 20
