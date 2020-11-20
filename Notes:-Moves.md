@@ -68,7 +68,7 @@ Symbol | Name | Type | Effect | Max. Uses |
 -|Nightmare| | | |
 👟⏫|Parkour|Mutant|Increases speed.|30
 💥|Peck|Flying|Deals damage.|35
-💉|Poison Sting| | | 
+💉|Poison Sting|Sting|Deals damage, may badly poison, dealing damage over time.|15
 💉|Poison Wrap|Sting|Deals damage, may poison, dealing damage over time.|20
 💥|Pound|Fighting|Deals damage.|35
 🔮|Pressure Points|Fighting|May increase the likelihood of landing a critical hit.|30
@@ -85,7 +85,7 @@ Symbol | Name | Type | Effect | Max. Uses |
 -|Skyward Throw| | | |
 -|Slash| |Deals damage.| 
 -|Sleeper Hold| | | |
-💥|Stun|Mutant|Deals damage.|30
+💥|Stun|Mutant|Deals damage and had a chance to Paralyze.|30
 -|Submission| | | |
 ⁉️|Supersonic|Sound|May cause confusion.|20
 💥/ ⚡|Shocking Punch|Shock|Deals damage, may paralyze.|15
@@ -94,7 +94,7 @@ Symbol | Name | Type | Effect | Max. Uses |
 ⚡|Thunder Wave|Shock|May paralyze.|20
 -|Thwack| | | |
 🔮|Transform|Mutant|The user takes on the form and abilities of their opponent.|10
-💉|Venom|Sting|Poisons the opponent, dealing damage over time.|10
+💉|Venom|Sting|Badly poisons the opponent, dealing damage over time.|10
 -|Vice Grip| | | |
 -|Voodoo| | | |
 🛡️⏫|Water Armor|Bubble|Increases defense.|40
