@@ -1237,7 +1237,7 @@ These items can only acquired by doing special activities or joining giveaways. 
 
 **Description:** A jar that has a 100% to capture any jellymon!
 
-[Image of Mindy's Jar](https://imgur.com/a/Sj5NX9A)
+![Image of Mindy's Glass Jar](https://i.poxgur.com/zRsyqN.png)
 ***
 
 # Shop Images
