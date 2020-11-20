@@ -1222,6 +1222,22 @@ All Jellymon items are apart of `Jellymon #9372` bot
 
 **Description:** Anchor! Anchor! I can't find my giant rusty anchor!!!!! Oh here it is... reduces your swimming speed.
 ***
+# Unbuyable Items
+These items can only acquired by doing special activities or joining giveaways. You **cannot **buy any of these items in the Barg'n-Mart store.
+***
+**Name:** Mindy's Glass Jar
+
+**Consumable:** Yes
+
+**Battle Exclusive:** Yes
+
+**Held by Jellymon:** No
+
+**Category:** Capture
+
+**Description:** A jar that has a 100% to capture any jellymon!
+
+![Image of Mindy's Glass Jar](https://imgur.com/a/Sj5NX9A)
 # Shop Images
 
 All items with pictures are downloadable [here.](https://drive.google.com/drive/folders/1JNAW55JUJWSUISbqRi65PXSfOyRtZZnL?usp=sharing) As of November 11th, 2020, not all items have pictures.
