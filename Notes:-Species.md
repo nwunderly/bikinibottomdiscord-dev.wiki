@@ -20,7 +20,7 @@ MON_NAME:
 ```yml
 #####################################################
 
-Jellymons listed: 35 / 67
+Jellymons listed: 62 / 67
 
 Floater:
   types: ?
