@@ -224,7 +224,8 @@ Thwacky:
   evo_lvl: ?
   evo_mon: Swoly
   moves:
-    0: bonk, counter, karate chop // ?
+    0: bonk, counter // ?
+    7: karate chop 
     10: low sweep
 
 Swoly:
