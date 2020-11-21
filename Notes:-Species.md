@@ -22,6 +22,13 @@ MON_NAME:
 
 Jellymons listed: 35 / 67
 
+Floater:
+  types: ?
+  evo_lvl: ?
+  evo_mon: Bulba
+  moves:
+    0: ?
+
 Bulba:
   types: fighting
   evo_lvl: 20
@@ -32,22 +39,43 @@ Bulba:
 
 Boxba:
   types: fighting
-  evo_lvl: ?
-  evo_mon: ?
+  evo_lvl: X
+  evo_mon: X
   moves:
 
 Sparks:
   types: shock
   evo_lvl: ?
-  evo_mon: ?
+  evo_mon: Surge
   moves: parkour, zap
+
+Surge:
+  types: shock
+  evo_lvl: ?
+  evo_mon: Galv
+  moves:
+    0: ?
+
+Galv:
+  types: shock
+  evo_lvl: X
+  evo_mon: X
+  moves:
+    0: ?
 
 Met:
   types: mutant
   evo_lvl: ?
-  evo_mon: ?
+  evo_mon: Yop
   moves:
     0: drain, metronome
+
+Yop:
+  types: mutant
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+    0: ?
 
 Dagare:
   types: sting
@@ -63,7 +91,7 @@ Dagare:
 Terrord:
   types: sting, spooky
   evo_lvl: ?
-  evo_mon: ?
+  evo_mon: Blamare
   moves:
     0: scratch, leer
     9: quick attack
@@ -71,33 +99,61 @@ Terrord:
     17: stun
     19: pressure points
 
+Blamare:
+  types: sting, spooky
+  evo_lvl: X
+  evo_mon: X
+  moves:
+    0: ?
+
 Loki:
   types: shock, mutant
-  evo_lvl: ?
-  evo_mon: ?
+  evo_lvl: X
+  evo_mon: X
   moves:
     0: lick, sing, ink cloud
 
 Toots:
   types: sound
   evo_lvl: ?
-  evo_mon: ?
+  evo_mon: Rave
   moves:
     0: metro boomin, sing
+
+Rave:
+  types: sound
+  evo_lvl: X
+  evo_mon: X
+  moves:
+    0: ?
 
 Ballad:
   types: sound, shock
   evo_lvl: ?
-  evo_mon: ?
+  evo_mon: Loki
   moves:
     0: lick, sing
 
 Bubly:
   types: bubble
   evo_lvl: ?
-  evo_mon: ?
+  evo_mon: Albin
   moves:
     0: bubble blow, water armor, counter
+
+Albin:
+  types: bubble
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+    0: ?
+
+Phaze:
+  types: ?
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+    0: ?
 
 Fuzzydoo:
   types: shock
@@ -109,7 +165,7 @@ Fuzzydoo:
 Pinky:
   types: shock
   evo_lvl: ?
-  evo_mon: ?
+  evo_mon: Fuzzydoo
   moves:
     0: zap
     10: bubble blow
@@ -119,7 +175,7 @@ Pinky:
 Blues:
   types: shock
   evo_lvl: ?
-  evo_mon: ?
+  evo_mon: Neptune
   moves:
     0: scratch
     10: leech life
@@ -127,16 +183,23 @@ Blues:
 Jeffrey:
   types: mutant
   evo_lvl: ?
-  evo_mon: ?
+  evo_mon: Geoffery
   moves:
     0: lick, growl
+
+Geoffery:
+  types: mutant
+  evo_lvl: X
+  evo_mon: X
+  moves:
+    0: ?
 
 # Some moves info might be wrong...
 
 King Jellion:
   types: mutant
-  evo_lvl: ?
-  evo_mon: ?
+  evo_lvl: X
+  evo_mon: X
   moves:
     0: metronome, drain
     9: Headbutt
@@ -159,10 +222,17 @@ Battie:
 Thwacky:
   types: fighting
   evo_lvl: ?
-  evo_mon: ?
+  evo_mon: Swoly
   moves:
     0: bonk, counter, karate chop // ?
     10: low sweep
+
+Swoly:
+  types: fighting
+  evo_lvl: X
+  evo_mon: X
+  moves:
+    0: ?
 
 Hickie:
   types: sting
@@ -174,38 +244,59 @@ Hickie:
 Crook:
   types: spooky
   evo_lvl: ?
-  evo_mon: ?
+  evo_mon: Kingpin
   moves:
     0: tackle, leer
     >7: confusion
     8: confuse ray
     12: lullaby
 
+Kingpin:
+  types: spooky
+  evo_lvl: X
+  evo_mon: X
+  moves:
+    0: ?
+
 Frostion:
   types: frost, mutant
   evo_lvl: ?
-  evo_mon: ?
+  evo_mon: King Frostion
   moves:
     0: metronome, drain, aurora beam, counter, haze // ?
+
+King Frostion:
+  types: frost, mutant
+  evo_lvl: X
+  evo_mon: X
+  moves:
+    0: ?
 
 Bantler:
   types: frost, bubble
   evo_lvl: ?
-  evo_mon: ?
+  evo_mon: Crestie
   moves:
     0: tackle, growl, horn attack // ?
 
 Hauntly:
   types: spooky
   evo_lvl: ?
-  evo_mon: ?
+  evo_mon: Mutta
   moves:
     0: leech life, leer, ink cloud, confuse ray // ?
+
+Mutta:
+  types: spooky
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+    0: ?
 
 Neptune:
   types: sting
   evo_lvl: ?
-  evo_mon: ?
+  evo_mon: Roial
   moves:
     0: scratch
     10: leech life
@@ -222,10 +313,24 @@ Kikoo:
 Misty:
   types: frost
   evo_lvl: ?
-  evo_mon: ?
+  evo_mon: Hickey
   moves:
     0: lick, lovely kiss, lullaby // ?
     13: peck
+
+Hickey:
+  types: frost
+  evo_lvl: ?
+  evo_mon: Pucker
+  moves:
+    0: ?
+
+Pucker:
+  types: frost
+  evo_lvl: X
+  evo_mon: X
+  moves:
+    0: ?
 
 # For the ones below, I'm just gonna list all of the moves without the levels, because I don't know them yet.
 
@@ -242,14 +347,28 @@ Swoly:
 Touca:
   types: flying
   evo_lvl: ?
-  evo_mon: ?
+  evo_mon: Bathe
   moves:
     0: peck, mirror move, screech, supersonic
 
+Bathe:
+  types: flying
+  evo_lvl: ?
+  evo_mon: Nosferau
+  moves:
+    0: ?
+
+Nosferau:
+  types: flying
+  evo_lvl: X
+  evo_mon: X
+  moves:
+    0: ?
+
 Dremly:
   types: sound
-  evo_lvl: ?
-  evo_mon: ?
+  evo_lvl: X
+  evo_mon: X
   moves:
     0: disable, leer, lullaby, reflect
     ?: thunder wave
@@ -264,14 +383,21 @@ Swoly:
 Beats:
   types: sound
   evo_lvl: ?
-  evo_mon: ?
+  evo_mon: Banjo
   moves:
     0: metro boomin, sing
 
+Beats:
+  types: sound
+  evo_lvl: X
+  evo_mon: X
+  moves:
+    0: ?
+
 Shifter:
   types: mutant
-  evo_lvl: ?
-  evo_mon: ?
+  evo_lvl: X
+  evo_mon: X
   moves:
     0: transform
 
@@ -285,13 +411,76 @@ Pucker:
 Crestie:
   types: bubble, shock
   evo_lvl: ?
-  evo_mon: ?
+  evo_mon: Hollar
   moves:
     0: growl, quick attack, rest, shield weild, tackle
 
+Hollar:
+  types: bubble, shock
+  evo_lvl: X
+  evo_mon: X
+  moves:
+    0: ?
+
 Roial:
   types: sting
-  evo_lvl: LVL
-  evo_mon: EVO_NAME
+  evo_lvl: X
+  evo_mon: X
   moves:
     0: scratch, leech life, meditate, recover
+
+Beely:
+  types: sting
+  evo_lvl: ?
+  evo_mon: Frosbee
+  moves:
+    0: fell stinger, scratch, sharpen
+
+Frosbee:
+  types: ?
+  evo_lvl: X
+  evo_mon: X
+  moves:
+    0: ?
+
+Graphy:
+  types: ?
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+    0: ?
+
+Eraza:
+  types: ?
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+    0: ?
+
+Steer:
+  types: ?
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+    0: ?
+
+Chill:
+  types: ?
+  evo_lvl: ?
+  evo_mon: Frost
+  moves:
+    0: ?
+
+Frost:
+  types: ?
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+    0: ?
+
+Lenny:
+  types: ?
+  evo_lvl: X
+  evo_mon: X
+  moves:
+    0: ?
