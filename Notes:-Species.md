@@ -480,8 +480,11 @@ Frost:
     0: ?
 
 Lenny:
-  types: ?
+  types: Mutant 
   evo_lvl: X
   evo_mon: X
   moves:
     0: ?
+    30: Mega Drain, Nightmare
+    30: Poison Sting, Shocking Punch 
+    40: Recover
