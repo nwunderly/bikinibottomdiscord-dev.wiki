@@ -25,7 +25,7 @@ Jellymons listed: 62 / 67
 Floater:
   types: ?
   evo_lvl: ?
-  evo_mon: Bulba
+  evo_mon: Bulba, Met, Sparks 
   moves:
     0: ?
 
@@ -40,7 +40,7 @@ Bulba:
 Boxba:
   types: fighting
   evo_lvl: X
-  evo_mon: X
+  evo_mon: Bruta
   moves:
 
 Sparks:
@@ -73,7 +73,7 @@ Met:
 Yop:
   types: mutant
   evo_lvl: ?
-  evo_mon: ?
+  evo_mon: Foz
   moves:
     0: ?
 
@@ -144,12 +144,12 @@ Bubly:
 Albin:
   types: bubble
   evo_lvl: ?
-  evo_mon: ?
+  evo_mon: Phaze
   moves:
     0: ?
 
 Phaze:
-  types: ?
+  types: Bubble
   evo_lvl: ?
   evo_mon: ?
   moves:
