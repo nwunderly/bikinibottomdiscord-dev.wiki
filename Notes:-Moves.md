@@ -21,7 +21,7 @@ Symbol(s) | Effect | Description
 💚|Healing|Recovers health.
 🔮|Unique|Move has a unique skill or doesn't fall into a specific category.
 
-### Moves listed: 80/97
+### Moves listed: 81/97
 
 Symbol | Name | Type | Effect | Max. Uses |
 -------|------|------|--------|-----------|
@@ -47,7 +47,7 @@ Symbol | Name | Type | Effect | Max. Uses |
 💥/ 🥶|Frost Beam|Frost|Deals damage, may freeze.|10
 💥/ 🥶 | Frost Punch | Frost | Deals damage, may freeze. | 15
 ⚔️🔻|Growl|Sound|Lowers attack.|40
-🔮|Growth| |Increases special.| 
+🔮|Growth|Mutant|Increases attack and Special stats.|40
 -|Gust| | | |
 🛡️⏫|Harden|Mutant|Increases defense.|30
 🔮|Haze|Frost|Resets all stat changes for the user and the opponent.|30
@@ -62,7 +62,7 @@ Symbol | Name | Type | Effect | Max. Uses |
 💥/ 🦵|Low Sweep|Fighting|Deals damage, may cause flinching.|20
 💤|Lullaby|Spooky|May inflict sleep.|20
 ⚔️⏫|Meditate|Physical|Increases attack.|15
--|Mega Drain| | | |
+💥/ 💚|Mega Drain|Mutant|Deals damage, recovers 10% health.|10
 💥|Mega Punch|Fighting|Deals strong damage.|20
 💥|Metro Boomin'|Sound|Deals damage.|15
 🔮|Metronome|Mutant|Performs a random move.|10
@@ -70,8 +70,8 @@ Symbol | Name | Type | Effect | Max. Uses |
 -|Nightmare| | | |
 👟⏫|Parkour|Mutant|Increases speed.|30
 💥|Peck|Flying|Deals damage.|35
-💉|Poison Sting|Sting|Deals damage, may badly poison, dealing damage over time.|15
-💉|Poison Wrap|Sting|Deals damage, may poison, dealing damage over time.|20
+💥/ 💉|Poison Sting|Sting|Deals damage, may badly poison, dealing damage over time.|15
+💥/ 💉|Poison Wrap|Sting|Deals damage, may poison, dealing damage over time.|20
 💥|Pound|Fighting|Deals damage.|35
 🔮|Pressure Points|Fighting|May increase the likelihood of landing a critical hit.|30
 💥|Quick Attack|Fighting|Deals damage.|30
@@ -85,12 +85,13 @@ Symbol | Name | Type | Effect | Max. Uses |
 🔮|Shield Wield|Fighting|Increases defense and attack, but lowers speed.|5
 💤|Sing|Sound|May inflict sleep.|15
 -|Skyward Throw| | | |
-💥|Slam|Fighting|Deals damage.|20
+💥|Slam|Fighting|Deals damage.|35
 -|Slash| |Deals damage.| 
 -|Sleeper Hold| | | |
 💥|Stun|Mutant|Deals damage and had a chance to Paralyze.|30
 -|Submission| | | |
 ⁉️|Supersonic|Sound|May cause confusion.|20
+💥|Surf|Bubble|Deals damage.|15
 💥/ ⚡|Shocking Punch|Shock|Deals damage, may paralyze.|15
 💥|Tackle|Fighting|Deals damage.|35
 -|Thunderbolt| | | |
