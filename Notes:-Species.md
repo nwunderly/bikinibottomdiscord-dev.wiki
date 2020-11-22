@@ -388,7 +388,7 @@ Beats:
   moves:
     0: metro boomin, sing
 
-Beats:
+Banjo:
   types: sound
   evo_lvl: X
   evo_mon: X
@@ -438,11 +438,11 @@ Beely:
     0: fell stinger, scratch, sharpen
 
 Frosbee:
-  types: ?
+  types: frost, sting
   evo_lvl: X
   evo_mon: X
   moves:
-    0: ?
+    0: fell stinger, scratch // ?
 
 Graphy:
   types: ?
