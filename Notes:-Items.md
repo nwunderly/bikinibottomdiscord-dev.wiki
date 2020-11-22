@@ -189,7 +189,7 @@ All Jellymon items are apart of `Jellymon #9372` bot
 
 **Description:** A Jar with higher catch odds than Glass Jars!
 
-![https://raw.githubusercontent.com/nwunderly/bikinibottomdiscord-dev/master/assets/Jellymon%20Items/JM11.png](Thick Glass Jar)
+![Thick Glass Jar](https://raw.githubusercontent.com/nwunderly/bikinibottomdiscord-dev/master/assets/Jellymon%20Items/JM11.png)
 
 ***
 **Name:** Reinforced Glass Jar
@@ -1261,7 +1261,7 @@ These items can only acquired by doing special activities or joining giveaways. 
 
 **Category:** Capture
 
-**Description:** A jar that has a 100% to capture any jellymon!
+**Description:** A jar that has a 100% chance to capture any jellymon!
 
 ![Image of Mindy's Glass Jar](https://raw.githubusercontent.com/nwunderly/bikinibottomdiscord-dev/master/assets/Jellymon%20Items/Mindy%20Jar.png)
 ***
