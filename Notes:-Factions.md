@@ -1,5 +1,3 @@
-`Editor Notes: If anyone could DM me a high res version of the Droid Union logo, that would be appreciated. - No ob`
-
 # Introduction
 ***
 First revealed in a [#announcements](https://discord.com/channels/384811165949231104/476854142846107668/773275297289994250) post on 11/03/2020, factions are guilds that you can join when first joining Jellymon. Joining a faction is **permanent** and cannot be changed unless you revoke your license. There are a total of three factions to join:
@@ -14,7 +12,7 @@ Neptune's Royalty Logo:
 
 Droid's Union Logo:
 
-![Union](https://raw.githubusercontent.com/nwunderly/bikinibottomdiscord-dev/master/assets/Factions/union.png)
+![Union](https://raw.githubusercontent.com/nwunderly/bikinibottomdiscord-dev/master/assets/Factions/droids_union.png)
 
 Sniper's Guild Logo:
 
