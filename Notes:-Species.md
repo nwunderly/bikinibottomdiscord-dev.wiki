@@ -443,6 +443,7 @@ Frosbee:
   evo_mon: X
   moves:
     0: fell stinger, scratch // ?
+    6: sharpen
 
 Graphy:
   types: ?
