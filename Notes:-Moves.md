@@ -21,18 +21,20 @@ Symbol(s) | Effect | Description
 💚|Healing|Recovers health.
 🔮|Unique|Move has a unique skill or doesn't fall into a specific category.
 
-### Moves listed: 78/97
+### Moves listed: 80/97
 
 Symbol | Name | Type | Effect | Max. Uses |
 -------|------|------|--------|-----------|
 💥/ 🛡️🔻|Acid|Sting|Deals damage, may lower defense.|30
 -|Attack Ritual| | | |
 💥/ (⚡)| Aurora Beam | Frost | Deals damage, may decrease speed. (Due to a bug, currently decreases attack.) | 20
--|Baby Flame| | | |
+💥/ (💉)|Baby Flame|Dragon|Deals damage, may leave the target with a burn|20
 -|Barrier| | | |
 -|Bite| | | |
+💥/ (⚡)|Body Slam|Fighting|Deals damage, may paralyze opponent.|15
 💥 | Bonk | Fighting | Deals damage. | 30
 💥/ (⚡) | Bubble Blow | Bubble | Deals damage, may decrease speed. | 30
+💥/ 👟🔻|Bubble Wave|Bubble|Deals damage, may decrease speed.|20
 -|Burning Sky Smash| | | |
 ⁉️ | Confuse Ray | Spooky | May cause confusion. | 10
 💥/ ⁉️ | Confusion | Spooky | Deals damage, may cause confusion.| 25
@@ -42,7 +44,7 @@ Symbol | Name | Type | Effect | Max. Uses |
 💥/ 💚 | Drain | Mutant | Deals damage, recovers 20% health. | 20
 -|Drill Peck| | | |
 💥/ 🔮|Fell Stinger|Sting|Deals high damage, but the user faints afterwards.|5
--|Frost Beam| | | |
+💥/ 🥶|Frost Beam|Frost|Deals damage, may freeze.|10
 💥/ 🥶 | Frost Punch | Frost | Deals damage, may freeze. | 15
 ⚔️🔻|Growl|Sound|Lowers attack.|40
 🔮|Growth| |Increases special.| 
@@ -83,6 +85,7 @@ Symbol | Name | Type | Effect | Max. Uses |
 🔮|Shield Wield|Fighting|Increases defense and attack, but lowers speed.|5
 💤|Sing|Sound|May inflict sleep.|15
 -|Skyward Throw| | | |
+💥|Slam|Fighting|Deals damage.|20
 -|Slash| |Deals damage.| 
 -|Sleeper Hold| | | |
 💥|Stun|Mutant|Deals damage and had a chance to Paralyze.|30
