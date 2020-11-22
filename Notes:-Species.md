@@ -435,7 +435,9 @@ Beely:
   evo_lvl: ?
   evo_mon: Frosbee
   moves:
-    0: fell stinger, scratch, sharpen
+    0: fell stinger, scratch // ?
+    6: sharpen
+    10: venom
 
 Frosbee:
   types: frost, sting
@@ -444,6 +446,7 @@ Frosbee:
   moves:
     0: fell stinger, scratch // ?
     6: sharpen
+    10: venom
 
 Graphy:
   types: ?
