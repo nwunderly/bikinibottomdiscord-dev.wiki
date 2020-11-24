@@ -350,7 +350,7 @@ Touca:
   evo_lvl: ?
   evo_mon: Bathe
   moves:
-    0: peck, mirror move, screech, supersonic
+    0: peck, mirror move, screech, supersonic, bite
 
 Bathe:
   types: flying
@@ -470,11 +470,11 @@ Steer:
     0: ?
 
 Chill:
-  types: ?
+  types: frost, sting
   evo_lvl: ?
   evo_mon: Frost
   moves:
-    0: ?
+    0: tackle, defense curl, aurora beam
 
 Frost:
   types: ?
