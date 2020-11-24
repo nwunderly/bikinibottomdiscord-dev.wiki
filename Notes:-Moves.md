@@ -30,7 +30,7 @@ Symbol | Name | Type | Effect | Max. Uses |
 💥/ (⚡)| Aurora Beam | Frost | Deals damage, may decrease speed. (Due to a bug, currently decreases attack.) | 20
 💥/ (💉)|Baby Flame|Dragon|Deals damage, may leave the target with a burn|20
 -|Barrier| | | |
--|Bite| | | |
+💥 / (🦵)|Bite|Physical|Deals damage, may flinch opponent.|25
 💥/ (⚡)|Body Slam|Fighting|Deals damage, may paralyze opponent.|15
 💥 | Bonk | Fighting | Deals damage. | 30
 💥/ (⚡) | Bubble Blow | Bubble | Deals damage, may decrease speed. | 30
@@ -90,6 +90,7 @@ Symbol | Name | Type | Effect | Max. Uses |
 -|Sleeper Hold| | | |
 💥|Stun|Mutant|Deals damage and had a chance to Paralyze.|30
 -|Submission| | | |
+-|Sulfur Vision| | | |
 ⁉️|Supersonic|Sound|May cause confusion.|20
 💥|Surf|Bubble|Deals damage.|15
 💥/ ⚡|Shocking Punch|Shock|Deals damage, may paralyze.|15
