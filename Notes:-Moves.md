@@ -31,6 +31,7 @@ Symbol | Name | Type | Effect | Max. Uses |
 💥/ (💉)|Baby Flame|Dragon|Deals damage, may leave the target with a burn|20
 -|Barrier| | | |
 💥 / (🦵)|Bite|Physical|Deals damage, may flinch opponent.|25
+-|Blizzard| | | |
 💥/ (⚡)|Body Slam|Fighting|Deals damage, may paralyze opponent.|15
 💥 | Bonk | Fighting | Deals damage. | 30
 💥/ (⚡) | Bubble Blow | Bubble | Deals damage, may decrease speed. | 30
@@ -75,6 +76,7 @@ Symbol | Name | Type | Effect | Max. Uses |
 💥|Pound|Fighting|Deals damage.|35
 🔮|Pressure Points|Fighting|May increase the likelihood of landing a critical hit.|30
 💥|Quick Attack|Fighting|Deals damage.|30
+-|Rave Dancin| | | |
 💚|Recover|Mutant|Recovers 50% health.|10
 🛡️⏫|Reflect|Mutant|Reduces damage received from Physical attacks, lasting for 5 turns.|20
 💚|Rest|Fighting|Recovers all health, but spend 2 turns resting afterwards.|10
