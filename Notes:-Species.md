@@ -462,10 +462,24 @@ Eraza:
   moves:
     0: ?
 
+Heifer:
+  types: ?
+  evo_lvl: ?
+  evo_mon: Steer
+  moves:
+    0: ?
+
 Steer:
   types: ?
   evo_lvl: ?
-  evo_mon: ?
+  evo_mon: Taurus
+  moves:
+    0: ?
+
+Taurus:
+  types: mutant, dragon
+  evo_lvl: X
+  evo_mon: X
   moves:
     0: ?
 
