@@ -105,7 +105,7 @@ Symbol | Name | Type | Effect | Max. Uses |
 -|Vice Grip| | | |
 -|Voodoo| | | |
 🛡️⏫|Water Armor|Bubble|Increases defense.|40
-💥|Water Hammer|Physical|Deals damage. Has a high chance to crit.|10
+💥|Water Hammer|Bubble|Deals damage. Has a high chance to crit.|10
 -|Ye Ol'Zap| | | |
 💥/ ⚡|Zap|Shock|Deals low damage, may paralyze.|30
 ***
