@@ -58,11 +58,11 @@ Sparks:
 Surge:
   types: shock
   evo_lvl: ?
-  evo_mon: Galv
+  evo_mon: Galve
   moves:
     0: ?
 
-Galv:
+Galve:
   types: shock
   evo_lvl: X
   evo_mon: X
