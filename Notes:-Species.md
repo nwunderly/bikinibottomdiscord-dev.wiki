@@ -39,8 +39,14 @@ Bulba:
 
 Boxba:
   types: fighting
-  evo_lvl: X
+  evo_lvl: ?
   evo_mon: Bruta
+  moves:
+
+Bruta:
+  types: fighting
+  evo_lvl: X
+  evo_mon: X
   moves:
 
 Sparks:
@@ -74,6 +80,13 @@ Yop:
   types: mutant
   evo_lvl: ?
   evo_mon: Foz
+  moves:
+    0: ?
+
+Foz:
+  types: mutant
+  evo_lvl: X
+  evo_mon: X
   moves:
     0: ?
 
@@ -122,6 +135,13 @@ Toots:
 
 Rave:
   types: sound
+  evo_lvl: ?
+  evo_mon: Mash
+  moves:
+    0: ?
+
+Mash:
+  types: ?
   evo_lvl: X
   evo_mon: X
   moves:
@@ -150,15 +170,15 @@ Albin:
 
 Phaze:
   types: Bubble
-  evo_lvl: ?
-  evo_mon: ?
+  evo_lvl: X
+  evo_mon: X
   moves:
     0: ?
 
 Fuzzydoo:
   types: shock
   evo_lvl: ?
-  evo_mon: ?
+  evo_mon: Kikoo
   moves:
     0: zap, bubble blow, harden, ink cloud // ?
 
@@ -195,6 +215,15 @@ Geoffery:
     0: ?
 
 # Some moves info might be wrong...
+
+Jellion:
+  types: mutant
+  evo_lvl: ?
+  evo_mon: King Jellion
+  moves:
+    0: metronome, drain
+    9: Headbutt
+
 
 King Jellion:
   types: mutant
@@ -290,7 +319,14 @@ Hauntly:
 Mutta:
   types: spooky
   evo_lvl: ?
-  evo_mon: ?
+  evo_mon: Abomina
+  moves:
+    0: ?
+
+Abomina:
+  types: ?
+  evo_lvl: X
+  evo_mon: X
   moves:
     0: ?
 
@@ -306,28 +342,28 @@ Neptune:
 
 Kikoo:
   types: ?
-  evo_lvl: ?
-  evo_mon: ?
+  evo_lvl: X
+  evo_mon: X
   moves:
     0: ?
 
 Misty:
   types: frost
   evo_lvl: ?
-  evo_mon: Hickey
+  evo_mon: Hickey, Pucker
   moves:
     0: lick, lovely kiss, lullaby // ?
     13: peck
 
 Hickey:
-  types: frost
-  evo_lvl: ?
-  evo_mon: Pucker
+  types: ?
+  evo_lvl: X
+  evo_mon: X
   moves:
     0: ?
 
 Pucker:
-  types: frost
+  types: ?
   evo_lvl: X
   evo_mon: X
   moves:
@@ -451,7 +487,7 @@ Frosbee:
 Graphy:
   types: ?
   evo_lvl: ?
-  evo_mon: ?
+  evo_mon: Geoffrey
   moves:
     0: ?
 
@@ -463,15 +499,15 @@ Eraza:
     0: ?
 
 Heifer:
-  types: ?
+  types: fighting
   evo_lvl: ?
   evo_mon: Steer
   moves:
     0: ?
 
 Steer:
-  types: ?
-  evo_lvl: ?
+  types: frost
+  evo_lvl: 50
   evo_mon: Taurus
   moves:
     0: ?
@@ -493,7 +529,14 @@ Chill:
 Frost:
   types: ?
   evo_lvl: ?
-  evo_mon: ?
+  evo_mon: Glance
+  moves:
+    0: ?
+
+Glance:
+  types: ?
+  evo_lvl: X
+  evo_mon: X
   moves:
     0: ?
 
