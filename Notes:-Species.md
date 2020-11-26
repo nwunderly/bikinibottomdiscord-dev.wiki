@@ -349,7 +349,7 @@ Kikoo:
 
 Misty:
   types: frost
-  evo_lvl: ?
+  evo_lvl: 20 // ?
   evo_mon: Hickey, Pucker
   moves:
     0: lick, lovely kiss, lullaby // ?
