@@ -21,7 +21,7 @@ Symbol(s) | Effect | Description
 💚|Healing|Recovers health.
 🔮|Unique|Move has a unique skill or doesn't fall into a specific category.
 
-### Moves listed: 81/97
+### Moves listed: 85/97
 
 Symbol | Name | Type | Effect | Max. Uses |
 -------|------|------|--------|-----------|
@@ -67,6 +67,7 @@ Symbol | Name | Type | Effect | Max. Uses |
 💥|Mega Punch|Fighting|Deals strong damage.|20
 💥|Metro Boomin'|Sound|Deals damage.|15
 🔮|Metronome|Mutant|Performs a random move.|10
+💥/ 💚|Mind Eater|Spooky|Deals damage, recovers 10% health.|15
 🔮|Mirror Move|Flying|Performs the opponent's previous move.|20
 -|Nightmare| | | |
 👟⏫|Parkour|Mutant|Increases speed.|30
