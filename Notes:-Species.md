@@ -24,14 +24,14 @@ Jellymons listed: 64 / 67
 
 Floater:
   types: ?
-  evo_lvl: ?
+  evo_lvl: X
   evo_mon: Bulba, Met, Sparks 
   moves:
     0: ?
 
 Bulba:
   types: fighting
-  evo_lvl: 20
+  evo_lvl: 18
   evo_mon: Boxba
   moves:
     0: defense curl, pound
@@ -39,7 +39,7 @@ Bulba:
 
 Boxba:
   types: fighting
-  evo_lvl: ?
+  evo_lvl: 35
   evo_mon: Bruta
   moves:
 
@@ -51,13 +51,13 @@ Bruta:
 
 Sparks:
   types: shock
-  evo_lvl: ?
+  evo_lvl: 18
   evo_mon: Surge
   moves: parkour, zap
 
 Surge:
   types: shock
-  evo_lvl: ?
+  evo_lvl: 35
   evo_mon: Galve
   moves:
     0: ?
@@ -71,14 +71,14 @@ Galve:
 
 Met:
   types: mutant
-  evo_lvl: ?
+  evo_lvl: 18
   evo_mon: Yop
   moves:
     0: drain, metronome
 
 Yop:
   types: mutant
-  evo_lvl: ?
+  evo_lvl: 35
   evo_mon: Foz
   moves:
     0: ?
@@ -250,7 +250,7 @@ Battie:
 
 Thwacky:
   types: fighting
-  evo_lvl: ?
+  evo_lvl: 35
   evo_mon: Swoly
   moves:
     0: bonk, counter // ?
@@ -290,7 +290,7 @@ Kingpin:
 
 Frostion:
   types: frost, mutant
-  evo_lvl: ?
+  evo_lvl: 25
   evo_mon: King Frostion
   moves:
     0: metronome, drain, aurora beam, counter, haze // ?
@@ -521,14 +521,14 @@ Taurus:
 
 Chill:
   types: frost, sting
-  evo_lvl: ?
+  evo_lvl: 40
   evo_mon: Frost
   moves:
     0: tackle, defense curl, aurora beam
 
 Frost:
   types: ?
-  evo_lvl: ?
+  evo_lvl: 50
   evo_mon: Glance
   moves:
     0: ?
