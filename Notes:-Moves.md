@@ -49,7 +49,7 @@ Symbol | Name | Type | Effect | Max. Uses |
 💥/ 🥶 | Frost Punch | Frost | Deals damage, may freeze. | 15
 ⚔️🔻|Growl|Sound|Lowers attack.|40
 🔮|Growth|Mutant|Increases attack and Special stats.|40
--|Gust| | | |
+💥|Gust|Flying|Deals damage.|35
 🛡️⏫|Harden|Mutant|Increases defense.|30
 🔮|Haze|Frost|Resets all stat changes for the user and the opponent.|30
 💥/ 🦵|Headbutt|Fighting|Deal damage, may cause flinching.|15
