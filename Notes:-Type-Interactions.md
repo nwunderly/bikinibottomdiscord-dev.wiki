@@ -1,3 +1,5 @@
+## [Cheesy's Weakness Chart](https://docs.google.com/spreadsheets/d/1yv1GbcSs_s6a72y_T8Gw-vFGZEfCUzGdjsWGuX35rX8/edit?usp=sharing)
+
 TYPES:
 - sting
 - shock
