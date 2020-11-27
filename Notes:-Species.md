@@ -1,5 +1,6 @@
 <sup>Put any info you find about particular jellymons that might be useful to add to the site</sup>
 
+## [Axo's and Hash's Jellymon Evo list](https://docs.google.com/spreadsheets/d/1SK7ZnLGoE-sUuWlH2PLZORGBRouI19V5LtgMWj1Hj3Q/edit?usp=sharing)
 ### TEMPLATE:
 ```yml
 # NOTES
