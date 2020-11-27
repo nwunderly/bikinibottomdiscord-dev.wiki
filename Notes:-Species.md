@@ -525,6 +525,7 @@ Chill:
   evo_mon: Frost
   moves:
     0: tackle, defense curl, aurora beam
+    20 haze
 
 Frost:
   types: ?
