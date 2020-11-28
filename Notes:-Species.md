@@ -257,6 +257,7 @@ Thwacky:
     0: bonk, counter // ?
     7: karate chop 
     10: low sweep
+    18: rolling backfist
 
 Swoly:
   types: fighting
@@ -340,6 +341,7 @@ Neptune:
     10: leech life
     12: meditate
     15: recover
+    25: slam
 
 Kikoo:
   types: ?
