@@ -21,7 +21,7 @@ Symbol(s) | Effect | Description
 💚|Healing|Recovers health.
 🔮|Unique|Move has a unique skill or doesn't fall into a specific category.
 
-### Moves listed: 85/97
+### Moves listed: 86/97
 
 Symbol | Name | Type | Effect | Max. Uses |
 -------|------|------|--------|-----------|
@@ -29,7 +29,7 @@ Symbol | Name | Type | Effect | Max. Uses |
 -|Attack Ritual| | | |
 💥/ (⚡)| Aurora Beam | Frost | Deals damage, may decrease speed. (Due to a bug, currently decreases attack.) | 20
 💥/ (💉)|Baby Flame|Dragon|Deals damage, may leave the target with a burn|20
--|Barrier| | | |
+🛡️⏫|Barrier|Fighting|Increases defense.|30
 💥 / (🦵)|Bite|Physical|Deals damage, may flinch opponent.|25
 -|Blizzard| | | |
 💥/ (⚡)|Body Slam|Fighting|Deals damage, may paralyze opponent.|15
