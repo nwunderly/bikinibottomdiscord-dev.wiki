@@ -12,7 +12,7 @@ Symbol(s) | Effect | Description
 🛡️🔻|Defense Down|Increases damage received
 ⁉️|Confusion|Chance to hit your target, but the chance to hit yourself.
 💉|DOT (Damage Over Time)|Deals damage gradually as turns pass.
-🦵|Flinching| 
+🦵|Flinching|Increases the chance to miss attacks. 
 ⚡|Paralysis|Decreases speed by 50%.
 👟⏫|Speed Up| Increases speed.
 👟🔻|Speed Down| Decreases speed.
