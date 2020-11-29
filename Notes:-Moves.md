@@ -107,8 +107,8 @@ Symbol | Name | Type | Effect | Max. Uses |
 -|Voodoo| | | |
 🛡️⏫|Water Armor|Bubble|Increases defense.|40
 💥|Water Hammer|Bubble|Deals damage. Has a high chance to crit.|10
--|Ye Ol'Brzap| | | |
--|Ye Ol'Zap| | | |
+💥|Ye Ol'Brzap|Dragon|Deals damage. Must recharge on next turn.|5
+💥|Ye Ol'Zap|Dragon|Deals damage.|10
 💥/ ⚡|Zap|Shock|Deals low damage, may paralyze.|30
 ***
 ## Cheesy's google sheet can be found [here.](https://docs.google.com/spreadsheets/d/1yv1GbcSs_s6a72y_T8Gw-vFGZEfCUzGdjsWGuX35rX8/edit#gid=1085270672)
