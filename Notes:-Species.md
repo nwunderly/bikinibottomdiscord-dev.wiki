@@ -342,6 +342,7 @@ Neptune:
     12: meditate
     15: recover
     25: slam
+    31: poison wrap
 
 Kikoo:
   types: ?
