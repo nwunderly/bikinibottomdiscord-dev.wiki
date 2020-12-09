@@ -554,3 +554,24 @@ Lenny:
     30: Mega Drain, Nightmare
     30: Poison Sting, Shocking Punch 
     40: Recover
+
+Fledgon:
+  types: ?
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+    0: ?
+
+Speckles:
+  types: ?
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+    0: ?
+
+Dreki:
+  types: ?
+  evo_lvl: ?
+  evo_mon: ?
+  moves:
+    0: ?
