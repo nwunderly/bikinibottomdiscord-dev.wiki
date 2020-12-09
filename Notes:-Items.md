@@ -936,6 +936,8 @@ All Jellymon items are apart of `Jellymon #9372` bot
 **Category:** Team-Cosmetic
 
 **Description:** Krusty Krab team background.
+
+![KK BG](https://raw.githubusercontent.com/nwunderly/bikinibottomdiscord-dev/master/assets/Jellymon%20Items/battle.png)
 ***
 **Name:** Sunset Enviroment
 
@@ -1265,6 +1267,41 @@ These items can only acquired by doing special activities or joining giveaways. 
 
 ![Image of Mindy's Glass Jar](https://raw.githubusercontent.com/nwunderly/bikinibottomdiscord-dev/master/assets/Jellymon%20Items/Mindy%20Jar.png)
 ***
+**Name:** Chrome Team Background
+
+**Item Number:** JM59
+
+**Stack Count:** 2
+
+**Consumable:** No
+
+**Battle Exclusive:** No
+
+**Held by Jellymon:** No
+
+**Category:** Team-Cosmetic
+
+**Description:** FUTUREEEEEEEEEEEEEEEEE team background.
+
+![Picture of Future BG](https://raw.githubusercontent.com/nwunderly/bikinibottomdiscord-dev/master/assets/Jellymon%20Items/team.png)
+***
+**Name:** Retro License
+
+**Item Number:** JM57
+
+**Stack Count:** 2
+
+**Consumable:** No
+
+**Battle Exclusive:** No
+
+**Held by Jellymon:** No
+
+**Category:** License-Cosmetic
+
+**Description:** Retro theme standard issue Catcher's License card.
+
+![Image of the Retro License](https://raw.githubusercontent.com/nwunderly/bikinibottomdiscord-dev/master/assets/Jellymon%20Items/license.png)
 
 # Shop Images
 
