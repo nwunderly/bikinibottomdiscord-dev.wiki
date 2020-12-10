@@ -104,7 +104,7 @@ Dagare:
 
 Terrord:
   types: sting, spooky
-  evo_lvl: ?
+  evo_lvl: 30
   evo_mon: Blamare
   moves:
     0: scratch, leer
