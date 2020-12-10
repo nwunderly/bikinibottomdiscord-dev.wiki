@@ -24,7 +24,7 @@ MON_NAME:
 Jellymons listed: 67 / 67
 
 Floater:
-  types: ?
+  types: bubble
   evo_lvl: X
   evo_mon: Bulba, Met, Sparks 
   moves:
