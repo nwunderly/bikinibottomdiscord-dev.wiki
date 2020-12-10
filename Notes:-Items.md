@@ -1265,6 +1265,8 @@ These items can only acquired by doing special activities or joining giveaways. 
 
 **Description:** A jar that has a 100% chance to capture any jellymon!
 
+**How to get it:** Only winners of the 10,000 member celebration giveaway won this jar
+
 ![Image of Mindy's Glass Jar](https://raw.githubusercontent.com/nwunderly/bikinibottomdiscord-dev/master/assets/Jellymon%20Items/Mindy%20Jar.png)
 ***
 **Name:** Chrome Team Background
@@ -1283,6 +1285,8 @@ These items can only acquired by doing special activities or joining giveaways. 
 
 **Description:** FUTUREEEEEEEEEEEEEEEEE team background.
 
+**How to get it:** Only coding helpers, beta testers, and artists could obtain this background
+
 ![Picture of Future BG](https://raw.githubusercontent.com/nwunderly/bikinibottomdiscord-dev/master/assets/Jellymon%20Items/team.png)
 ***
 **Name:** Retro License
@@ -1300,6 +1304,8 @@ These items can only acquired by doing special activities or joining giveaways. 
 **Category:** License-Cosmetic
 
 **Description:** Retro theme standard issue Catcher's License card.
+
+Only coding helpers, beta testers, and artists could obtain this license
 
 ![Image of the Retro License](https://raw.githubusercontent.com/nwunderly/bikinibottomdiscord-dev/master/assets/Jellymon%20Items/license.png)
 
