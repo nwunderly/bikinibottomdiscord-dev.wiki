@@ -1265,7 +1265,7 @@ These items can only acquired by doing special activities or joining giveaways. 
 
 **Description:** A jar that has a 100% chance to capture any jellymon!
 
-**How to get it:** Only winners of the 10,000 member celebration giveaway won this jar
+**How to get it:** Only winners of the 10,000 member celebration [giveaway](https://discord.com/channels/384811165949231104/651142213501321263/777689292033622036) won this jar
 
 ![Image of Mindy's Glass Jar](https://raw.githubusercontent.com/nwunderly/bikinibottomdiscord-dev/master/assets/Jellymon%20Items/Mindy%20Jar.png)
 ***
