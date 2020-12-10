@@ -1305,7 +1305,7 @@ These items can only acquired by doing special activities or joining giveaways. 
 
 **Description:** Retro theme standard issue Catcher's License card.
 
-Only coding helpers, beta testers, and artists could obtain this license
+**How to get it:**Only coding helpers, beta testers, and artists could obtain this license
 
 ![Image of the Retro License](https://raw.githubusercontent.com/nwunderly/bikinibottomdiscord-dev/master/assets/Jellymon%20Items/license.png)
 
