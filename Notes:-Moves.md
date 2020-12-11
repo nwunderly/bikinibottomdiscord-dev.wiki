@@ -104,7 +104,7 @@ Symbol | Name | Type | Effect | Max. Uses |
 🔮|Transform|Mutant|The user takes on the form and abilities of their opponent.|10
 💉|Venom|Sting|Badly poisons the opponent, dealing damage over time.|10
 -|Vice Grip| | | |
--|Voodoo| | | |
+💉|Voodoo|Mutant|User cuts their current health in half to damage their opponent over time. |10
 🛡️⏫|Water Armor|Bubble|Increases defense.|40
 💥|Water Hammer|Bubble|Deals damage. Has a high chance to crit.|10
 💥|Ye Ol'Brzap|Dragon|Deals damage. Must recharge on next turn.|5
