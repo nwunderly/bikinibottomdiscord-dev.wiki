@@ -100,10 +100,10 @@ Symbol | Name | Type | Effect | Max. Uses |
 💥|Tackle|Fighting|Deals damage.|35
 -|Thunderbolt| | | |
 ⚡|Thunder Wave|Shock|May paralyze.|20
--|Thwack| | | |
+💥/ ⁉️|Thwack|Fighting|Deals strong damage, may confuse the user.|10
 🔮|Transform|Mutant|The user takes on the form and abilities of their opponent.|10
 💉|Venom|Sting|Badly poisons the opponent, dealing damage over time.|10
--|Vice Grip| | | |
+💥|Vice Grip|Fighting|Deals damage.|30
 💉|Voodoo|Mutant|User cuts their current health in half to damage their opponent over time. |10
 🛡️⏫|Water Armor|Bubble|Increases defense.|40
 💥|Water Hammer|Bubble|Deals damage. Has a high chance to crit.|10
