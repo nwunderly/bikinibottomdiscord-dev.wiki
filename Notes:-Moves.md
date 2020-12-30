@@ -69,7 +69,7 @@ Symbol | Name | Type | Effect | Max. Uses |
 🔮|Metronome|Mutant|Performs a random move.|10
 💥/ 💚|Mind Eater|Spooky|Deals damage, recovers 10% health.|15
 🔮|Mirror Move|Flying|Performs the opponent's previous move.|20
--|Nightmare| | | |
+⁉️|Nightmare|Spooky|May confuse the opponent.|20
 👟⏫|Parkour|Mutant|Increases speed.|30
 💥|Peck|Flying|Deals damage.|35
 💥/ 💉|Poison Sting|Sting|Deals damage, may badly poison, dealing damage over time.|15
