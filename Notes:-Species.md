@@ -554,6 +554,7 @@ Lenny:
     30: Mega Drain, Nightmare
     30: Poison Sting, Shocking Punch 
     40: Recover
+    60: Ye' Ol' Brzap, Brzap
 
 Fledgon:
   types: ?
