@@ -30,7 +30,7 @@ Symbol | Name | Type | Effect | Max. Uses |
 💥/ (⚡)| Aurora Beam | Frost | Deals damage, may decrease speed. (Due to a bug, currently decreases attack.) | 20
 💥/ (💉)|Baby Flame|Dragon|Deals damage, may leave the target with a burn|20
 🛡️⏫|Barrier|Fighting|Increases defense.|30
-💥 / (🦵)|Bite|Physical|Deals damage, may flinch opponent.|25
+💥 / (🦵)|Bite|Mutant|Deals damage, may flinch opponent.|25
 -|Blizzard| | | |
 💥/ (⚡)|Body Slam|Fighting|Deals damage, may paralyze opponent.|15
 💥 | Bonk | Fighting | Deals damage. | 30
@@ -43,7 +43,7 @@ Symbol | Name | Type | Effect | Max. Uses |
 🛡️⏫|Defense Curl|Fighting|Raises defense.|40
 🔮 | Disable | Spooky | Potentially disables the opponent's previous move. | 20
 💥/ 💚 | Drain | Mutant | Deals damage, recovers 20% health. | 20
--|Drill Peck| | | |
+💥|Drill Peck|Flying|Repeatedly deals damage.|20
 💥/ 🔮|Fell Stinger|Sting|Deals high damage, but the user faints afterwards.|5
 💥/ 🥶|Frost Beam|Frost|Deals damage, may freeze.|10
 💥/ 🥶 | Frost Punch | Frost | Deals damage, may freeze. | 15
@@ -62,7 +62,7 @@ Symbol | Name | Type | Effect | Max. Uses |
 💤|Lovely Kiss|Mutant|May inflict sleep.|10
 💥/ 🦵|Low Sweep|Fighting|Deals damage, may cause flinching.|20
 💤|Lullaby|Spooky|May inflict sleep.|20
-⚔️⏫|Meditate|Physical|Increases attack.|15
+⚔️⏫|Meditate|Fighting|Increases attack.|15
 💥/ 💚|Mega Drain|Mutant|Deals damage, recovers 10% health.|10
 💥|Mega Punch|Fighting|Deals strong damage.|20
 💥|Metro Boomin'|Sound|Deals damage.|15
@@ -92,13 +92,13 @@ Symbol | Name | Type | Effect | Max. Uses |
 -|Slash| |Deals damage.| 
 -|Sleeper Hold| | | |
 💥|Stun|Mutant|Deals damage and had a chance to Paralyze.|30
--|Submission| | | |
+💥|Submission|Fighting|Deals damage, but user receives damage in recoil.|25
 -|Sulfur Vision| | | |
 ⁉️|Supersonic|Sound|May cause confusion.|20
 💥|Surf|Bubble|Deals damage.|15
 💥/ ⚡|Shocking Punch|Shock|Deals damage, may paralyze.|15
 💥|Tackle|Fighting|Deals damage.|35
--|Thunderbolt| | | |
+💥/ ⚡|Thunderbolt|Shock|May paralyze.|15
 ⚡|Thunder Wave|Shock|May paralyze.|20
 💥/ ⁉️|Thwack|Fighting|Deals strong damage, may confuse the user.|10
 🔮|Transform|Mutant|The user takes on the form and abilities of their opponent.|10
