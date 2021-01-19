@@ -26,11 +26,11 @@ Symbol(s) | Effect | Description
 Symbol | Name | Type | Effect | Max. Uses |
 -------|------|------|--------|-----------|
 💥/ 🛡️🔻|Acid|Sting|Deals damage, may lower defense.|30
--|Attack Ritual| | | |
+⚔️⏫/ 💉|Attack Ritual|Fighting|Raises attack. Opponent also take damage for 5 turns.|30
 💥/ (⚡)| Aurora Beam | Frost | Deals damage, may decrease speed. (Due to a bug, currently decreases attack.) | 20
 💥/ (💉)|Baby Flame|Dragon|Deals damage, may leave the target with a burn|20
 🛡️⏫|Barrier|Fighting|Increases defense.|30
-💥 / (🦵)|Bite|Mutant|Deals damage, may flinch opponent.|25
+💥/ (🦵)|Bite|Mutant|Deals damage, may flinch opponent.|25
 -|Blizzard| | | |
 💥/ (⚡)|Body Slam|Fighting|Deals damage, may paralyze opponent.|15
 💥 | Bonk | Fighting | Deals damage. | 30
@@ -89,7 +89,7 @@ Symbol | Name | Type | Effect | Max. Uses |
 💤|Sing|Sound|May inflict sleep.|15
 -|Skyward Throw| | | |
 💥|Slam|Fighting|Deals damage.|35
--|Slash| |Deals damage.| 
+💥|Slash|Sting|Deals damage. Move lands crits more often.|20
 -|Sleeper Hold| | | |
 💥|Stun|Mutant|Deals damage and had a chance to Paralyze.|30
 💥|Submission|Fighting|Deals damage, but user receives damage in recoil.|25
