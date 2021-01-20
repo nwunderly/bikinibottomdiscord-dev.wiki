@@ -21,7 +21,7 @@ Symbol(s) | Effect | Description
 💚|Healing|Recovers health.
 🔮|Unique|Move has a unique skill or doesn't fall into a specific category.
 
-### Moves listed: 86/97
+### Moves listed: 88/97
 
 Symbol | Name | Type | Effect | Max. Uses |
 -------|------|------|--------|-----------|
@@ -34,6 +34,7 @@ Symbol | Name | Type | Effect | Max. Uses |
 -|Blizzard| | | |
 💥/ (⚡)|Body Slam|Fighting|Deals damage, may paralyze opponent.|15
 💥 | Bonk | Fighting | Deals damage. | 30
+💥/ ⚡ | Brzap | Shock | Deals damage, may paralyze. | 10
 💥/ (⚡) | Bubble Blow | Bubble | Deals damage, may decrease speed. | 30
 💥/ 👟🔻|Bubble Wave|Bubble|Deals damage, may decrease speed.|20
 -|Burning Sky Smash| | | |
@@ -54,6 +55,7 @@ Symbol | Name | Type | Effect | Max. Uses |
 🔮|Haze|Frost|Resets all stat changes for the user and the opponent.|30
 💥/ 🦵|Headbutt|Fighting|Deal damage, may cause flinching.|15
 💥|Horn Attack|Mutant|Deals damage.|25
+-|Hydro Pump| | | |
 🎯🔻|Ink Cloud|Spooky|Lowers attack accuracy.|15
 💥|Karate Chop|Fighting|Deals moderate damage.|25
 💥/ 💚|Leech Life|Spooky|Deals damage, recovers 10% health.|15
