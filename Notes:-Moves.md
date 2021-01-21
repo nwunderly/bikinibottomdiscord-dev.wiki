@@ -31,13 +31,13 @@ Symbol | Name | Type | Effect | Max. Uses |
 💥/ (💉)|Baby Flame|Dragon|Deals damage, may leave the target with a burn|20
 🛡️⏫|Barrier|Fighting|Increases defense.|30
 💥/ (🦵)|Bite|Mutant|Deals damage, may flinch opponent.|25
--|Blizzard| | | |
+💥/ (🥶)|Blizzard|Frost|Deals damage. May freeze opponent.|5
 💥/ (⚡)|Body Slam|Fighting|Deals damage, may paralyze opponent.|15
 💥 | Bonk | Fighting | Deals damage. | 30
 💥/ ⚡ | Brzap | Shock | Deals damage, may paralyze. | 10
 💥/ (⚡) | Bubble Blow | Bubble | Deals damage, may decrease speed. | 30
 💥/ 👟🔻|Bubble Wave|Bubble|Deals damage, may decrease speed.|20
--|Burning Sky Smash| | | |
+💥|Burning Sky Smash|Flying|User charges up for one turn, then attacks.|5
 ⁉️ | Confuse Ray | Spooky | May cause confusion. | 10
 💥/ ⁉️ | Confusion | Spooky | Deals damage, may cause confusion.| 25
 💥/ 🔮 | Counter | Fighting | If hit with a Physical move, counter with twice as much damage. | 20
@@ -79,7 +79,7 @@ Symbol | Name | Type | Effect | Max. Uses |
 💥|Pound|Fighting|Deals damage.|35
 🔮|Pressure Points|Fighting|May increase the likelihood of landing a critical hit.|30
 💥|Quick Attack|Fighting|Deals damage.|30
--|Rave Dancin| | | |
+💥/ (⁉️)|Rave Dancin|Sound|Deals damage. May confuse opponent.|10
 💚|Recover|Mutant|Recovers 50% health.|10
 🛡️⏫|Reflect|Mutant|Reduces damage received from Physical attacks, lasting for 5 turns.|20
 💚|Rest|Fighting|Recovers all health, but spend 2 turns resting afterwards.|10
@@ -89,13 +89,13 @@ Symbol | Name | Type | Effect | Max. Uses |
 ⚔️⏫|Sharpen|Sting|Increases attack.|30
 🔮|Shield Wield|Fighting|Increases defense and attack, but lowers speed.|5
 💤|Sing|Sound|May inflict sleep.|15
--|Skyward Throw| | | |
+💥|Skyward Throw|Flying|Deals damage.|15
 💥|Slam|Fighting|Deals damage.|35
 💥|Slash|Sting|Deals damage. Move lands crits more often.|20
 💤|Sleeper Hold|Mutant|Makes the opponent asleep.|10
-💥|Stun|Mutant|Deals damage and had a chance to Paralyze.|30
+⚡|Stun|Mutant|Paralyzes opponent.|30
 💥|Submission|Fighting|Deals damage, but user receives damage in recoil.|25
--|Sulfur Vision| | | |
+💥|Sulfur Vision|Flying|Deals damage.|15
 ⁉️|Supersonic|Sound|May cause confusion.|20
 💥|Surf|Bubble|Deals damage.|15
 💥/ ⚡|Shocking Punch|Shock|Deals damage, may paralyze.|15
