@@ -92,7 +92,7 @@ Symbol | Name | Type | Effect | Max. Uses |
 -|Skyward Throw| | | |
 💥|Slam|Fighting|Deals damage.|35
 💥|Slash|Sting|Deals damage. Move lands crits more often.|20
--|Sleeper Hold| | | |
+💤|Sleeper Hold|Mutant|Makes the opponent asleep.|10
 💥|Stun|Mutant|Deals damage and had a chance to Paralyze.|30
 💥|Submission|Fighting|Deals damage, but user receives damage in recoil.|25
 -|Sulfur Vision| | | |
