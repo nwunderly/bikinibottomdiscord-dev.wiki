@@ -55,7 +55,7 @@ Symbol | Name | Type | Effect | Max. Uses |
 🔮|Haze|Frost|Resets all stat changes for the user and the opponent.|30
 💥/ 🦵|Headbutt|Fighting|Deal damage, may cause flinching.|15
 💥|Horn Attack|Mutant|Deals damage.|25
--|Hydro Pump| | | |
+💥|Hydro Pump|Bubble|Deals damage.|5
 🎯🔻|Ink Cloud|Spooky|Lowers attack accuracy.|15
 💥|Karate Chop|Fighting|Deals moderate damage.|25
 💥/ 💚|Leech Life|Spooky|Deals damage, recovers 10% health.|15
