@@ -21,7 +21,7 @@ Symbol(s) | Effect | Description
 💚|Healing|Recovers health.
 🔮|Unique|Move has a unique skill or doesn't fall into a specific category.
 
-### Moves listed: 88/97
+### Moves listed: 90/97
 
 Symbol | Name | Type | Effect | Max. Uses |
 -------|------|------|--------|-----------|
@@ -36,6 +36,7 @@ Symbol | Name | Type | Effect | Max. Uses |
 💥 | Bonk | Fighting | Deals damage. | 30
 💥/ ⚡ | Brzap | Shock | Deals damage, may paralyze. | 10
 💥/ (⚡) | Bubble Blow | Bubble | Deals damage, may decrease speed. | 30
+💥 | Bubble Tornado | Bubble | Deals damage. | 15
 💥/ 👟🔻|Bubble Wave|Bubble|Deals damage, may decrease speed.|20
 💥|Burning Sky Smash|Flying|User charges up for one turn, then attacks.|5
 ⁉️ | Confuse Ray | Spooky | May cause confusion. | 10
@@ -43,6 +44,7 @@ Symbol | Name | Type | Effect | Max. Uses |
 💥/ 🔮 | Counter | Fighting | If hit with a Physical move, counter with twice as much damage. | 20
 🛡️⏫|Defense Curl|Fighting|Raises defense.|40
 🔮 | Disable | Spooky | Potentially disables the opponent's previous move. | 20
+💥/ 💚 | Dragon Blossom| Mutant | Deals damage. User recovers hp for 2 turns. | 5
 💥/ 💚 | Drain | Mutant | Deals damage, recovers 20% health. | 20
 💥|Drill Peck|Flying|Repeatedly deals damage.|20
 💥/ 🔮|Fell Stinger|Sting|Deals high damage, but the user faints afterwards.|5
